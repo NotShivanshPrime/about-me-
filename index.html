@@ -307,7 +307,7 @@
         .ff-card p,
         .dhh-card p { color: #cccccc; line-height: 1.8; }
 
-        /* Free Fire Profile Banner Showcase */
+        /* Unmodified Free Fire Profile Image Showcase */
         .ff-profile-showcase {
             margin: 22px 0 28px;
             background: #1a1a24;
@@ -316,22 +316,19 @@
             overflow: hidden;
             box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
         }
-        .ff-profile-crop {
+        .ff-profile-frame {
             width: 100%;
             min-height: 240px;
-            max-height: 360px;
-            overflow: hidden;
             position: relative;
-            background: linear-gradient(135deg, #161622, #241710);
+            background: #0e0e14;
             display: flex;
             align-items: center;
             justify-content: center;
         }
-        .ff-profile-crop img {
+        .ff-profile-frame img {
             width: 100%;
-            height: 360px;
-            object-fit: cover;
-            object-position: 62% 38%;
+            height: auto;
+            object-fit: contain;
             display: block;
         }
         .ff-upload-fallback {
@@ -744,9 +741,9 @@
                     Welcome to the <span class="highlight-gold">Free Fire</span> section. This page presents competitive <span class="highlight-red">Battle Royale</span> and Clash Squad sessions, customized HUD and sensitivity configurations, and selected gameplay highlights.
                 </p>
 
-                <!-- CROPPED FREE FIRE PROFILE IMAGE -->
+                <!-- ORIGINAL FREE FIRE PROFILE IMAGE -->
                 <div class="ff-profile-showcase">
-                    <div class="ff-profile-crop">
+                    <div class="ff-profile-frame">
                         <img id="ffProfileImg" src="freefire-profile.jpg" alt="Shivansh Free Fire MAX Profile" onerror="this.style.display='none'; document.getElementById('ffFallbackBox').style.display='block';">
                         <div id="ffFallbackBox" class="ff-upload-fallback">
                             <p>Select a Free Fire profile screenshot using the button below to display it here, or save the image file as <strong>freefire-profile.jpg</strong> in the same directory as this page:</p>
@@ -915,3 +912,5 @@
 
 </body>
 </html>
+```[cite: 2]
+
