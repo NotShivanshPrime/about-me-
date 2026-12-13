@@ -10,54 +10,76 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
-            background: #09090c;
+            background-color: #07070b;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                radial-gradient(circle at 80% 25%, rgba(231, 76, 60, 0.08), transparent 45%),
+                radial-gradient(circle at 20% 75%, rgba(241, 196, 15, 0.06), transparent 45%);
+            background-size: 42px 42px, 42px 42px, 100% 100%, 100% 100%;
             color: #eeeeee;
             overflow-x: hidden;
+        }
+
+        /* Extreme Scroll Progress Bar */
+        #scrollProgress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, #ff3b30, #f1c40f, #ff8c00);
+            box-shadow: 0 0 14px rgba(255, 140, 0, 0.85);
+            z-index: 2000;
+            transition: width 0.08s linear;
         }
 
         header {
             position: relative;
             background-image:
-                radial-gradient(circle at 50% 18%, rgba(231, 76, 60, 0.28), transparent 62%),
-                linear-gradient(to bottom, rgba(9, 9, 12, 0.42), rgba(9, 9, 12, 0.96)),
+                radial-gradient(circle at 50% 18%, rgba(231, 76, 60, 0.35), transparent 62%),
+                linear-gradient(to bottom, rgba(7, 7, 11, 0.35), rgba(7, 7, 11, 0.97)),
                 url('https://picsum.photos/1600/900?random=101');
             background-size: cover;
             background-position: center 30%;
             background-repeat: no-repeat;
-            padding: 110px 20px 95px;
+            padding: 115px 20px 98px;
             text-align: center;
-            border-bottom: 2px solid rgba(231, 76, 60, 0.65);
+            border-bottom: 2px solid rgba(231, 76, 60, 0.75);
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.75);
         }
 
         .header-badge {
             display: inline-block;
-            padding: 6px 14px;
+            padding: 6px 16px;
             margin-bottom: 16px;
             border-radius: 999px;
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(241, 196, 15, 0.35);
             color: #f1c40f;
             font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 2px;
+            font-weight: 800;
+            letter-spacing: 2.2px;
             text-transform: uppercase;
+            box-shadow: 0 0 20px rgba(241, 196, 15, 0.15);
         }
 
         header h1 {
-            font-size: clamp(2.1rem, 5vw, 3.6rem);
-            letter-spacing: 3px;
+            font-size: clamp(2.15rem, 5.2vw, 3.8rem);
+            letter-spacing: 3.5px;
             margin: 0;
-            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.95);
+            text-shadow: 0 6px 26px rgba(0, 0, 0, 0.95), 0 0 28px rgba(231, 76, 60, 0.35);
             font-weight: 900;
             color: #ffffff;
         }
 
         header .subtitle {
-            max-width: 620px;
+            max-width: 640px;
             margin: 14px auto 0;
-            color: #c7c7d1;
-            font-size: 1rem;
-            line-height: 1.6;
+            color: #d2d2de;
+            font-size: 1.02rem;
+            line-height: 1.65;
         }
 
         .knife-emoji { display: inline-block; }
@@ -67,59 +89,69 @@
             justify-content: center;
             gap: 10px;
             flex-wrap: wrap;
-            background: #0e0e13;
+            background: rgba(14, 14, 20, 0.82);
+            backdrop-filter: blur(14px);
             padding: 12px 16px;
             position: sticky;
             top: 0;
             z-index: 1000;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
         }
         nav a {
-            color: #c8c8d2;
-            padding: 8px 16px;
+            color: #d0d0dc;
+            padding: 8px 18px;
             border-radius: 999px;
             text-decoration: none;
             font-weight: 700;
             font-size: 0.9rem;
+            border: 1px solid transparent;
+            transition: all 0.22s ease;
         }
         nav a:hover {
             color: #ffffff;
-            background: rgba(231, 76, 60, 0.18);
+            background: rgba(231, 76, 60, 0.22);
+            border-color: rgba(231, 76, 60, 0.5);
+            box-shadow: 0 0 16px rgba(231, 76, 60, 0.28);
+            transform: translateY(-1px);
         }
 
         .container {
             max-width: 920px;
-            margin: 36px auto;
+            margin: 40px auto;
             padding: 0 20px;
         }
         .section-title {
             text-align: center;
             font-size: 1.75rem;
             color: #ffffff;
-            margin-bottom: 24px;
-            letter-spacing: 2px;
+            margin-bottom: 26px;
+            letter-spacing: 2.5px;
             text-transform: uppercase;
-            font-weight: 800;
+            font-weight: 900;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
         }
 
         .about-box {
-            background: #14141b;
-            padding: 36px;
-            border-radius: 16px;
+            background: rgba(20, 20, 29, 0.88);
+            backdrop-filter: blur(12px);
+            padding: 38px;
+            border-radius: 18px;
             border-left: 4px solid #e74c3c;
-            border-top: 1px solid rgba(255, 255, 255, 0.06);
-            border-right: 1px solid rgba(255, 255, 255, 0.06);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
         }
         .about-box p {
             font-size: 1.06rem;
-            line-height: 1.8;
-            color: #cccccc;
+            line-height: 1.82;
+            color: #d2d2dc;
             margin-bottom: 22px;
             margin-top: 0;
         }
-        .highlight-red { color: #e74c3c; font-weight: 700; }
-        .highlight-gold { color: #f1c40f; font-weight: 700; }
+        .highlight-red { color: #ff5242; font-weight: 700; }
+        .highlight-gold { color: #f7ca18; font-weight: 700; }
 
         .prime-attributes {
             display: flex;
@@ -130,13 +162,20 @@
             margin: 0;
         }
         .prime-attributes li {
-            background: #1b1b24;
-            color: #f0f0f6;
+            background: #1c1c28;
+            color: #f5f5fc;
             padding: 9px 18px;
             border-radius: 999px;
             font-weight: 700;
             font-size: 0.85rem;
-            border: 1px solid rgba(231, 76, 60, 0.35);
+            border: 1px solid rgba(231, 76, 60, 0.4);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .prime-attributes li:hover {
+            transform: translateY(-2px);
+            border-color: #f1c40f;
+            box-shadow: 0 6px 18px rgba(241, 196, 15, 0.2);
         }
 
         .social-contact-grid, .more-info-grid {
@@ -151,27 +190,38 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            background: #14141b;
+            background: rgba(20, 20, 29, 0.9);
+            backdrop-filter: blur(10px);
             padding: 42px 24px;
-            border-radius: 18px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.09);
             text-decoration: none;
             color: #ffffff;
-            transition: transform 0.25s ease, border-color 0.25s ease;
+            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+            transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
         }
-        .interactive-link-card:hover { transform: translateY(-5px); }
-        .interactive-link-card.youtube-card:hover { border-color: #ff0000; }
-        .interactive-link-card.instagram-card:hover { border-color: #e1306c; }
-        .interactive-link-card.info-card:hover { border-color: #f1c40f; }
+        .interactive-link-card:hover { transform: translateY(-7px); }
+        .interactive-link-card.youtube-card:hover {
+            border-color: #ff0000;
+            box-shadow: 0 18px 40px rgba(255, 0, 0, 0.24);
+        }
+        .interactive-link-card.instagram-card:hover {
+            border-color: #e1306c;
+            box-shadow: 0 18px 40px rgba(225, 48, 108, 0.24);
+        }
+        .interactive-link-card.info-card:hover {
+            border-color: #f1c40f;
+            box-shadow: 0 18px 40px rgba(241, 196, 15, 0.24);
+        }
 
         .card-content { text-align: center; }
         .brand-icon { font-size: 3.4rem; margin-bottom: 14px; display: inline-block; }
-        .yt-color { color: #ff0000; }
-        .ig-color { color: #e1306c; }
-        .info-color { color: #f1c40f; }
+        .yt-color { color: #ff2a2a; filter: drop-shadow(0 0 12px rgba(255, 0, 0, 0.45)); }
+        .ig-color { color: #ff4785; filter: drop-shadow(0 0 12px rgba(225, 48, 108, 0.45)); }
+        .info-color { color: #f7ca18; filter: drop-shadow(0 0 12px rgba(241, 196, 15, 0.45)); }
 
         .interactive-link-card h3 { font-size: 1.55rem; margin: 0 0 10px; font-weight: 800; }
-        .interactive-link-card p { font-size: 0.95rem; color: #b4b4c0; margin: 0; line-height: 1.6; }
+        .interactive-link-card p { font-size: 0.95rem; color: #bcbcd0; margin: 0; line-height: 1.6; }
 
         /* Pure CSS Multi-Page Switch via :target */
         #more-info-page,
@@ -185,7 +235,7 @@
         #free-fire-page:target,
         #dhh-vibes-page:target {
             display: block;
-            animation: fadeInPage 0.45s ease;
+            animation: fadeInPage 0.45s cubic-bezier(0.22, 1, 0.36, 1);
         }
         body:has(#more-info-page:target) #main-page,
         body:has(#game-modding-page:target) #main-page,
@@ -195,109 +245,94 @@
         }
 
         @keyframes fadeInPage {
-            0% { opacity: 0; transform: scale(0.96) translateY(16px); }
-            60% { opacity: 1; transform: scale(1.01); }
+            0% { opacity: 0; transform: scale(0.97) translateY(16px); }
             100% { opacity: 1; transform: scale(1) translateY(0); }
         }
 
         .more-info-header {
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(241, 196, 15, 0.24), transparent 62%),
-                linear-gradient(to bottom, rgba(12, 12, 16, 0.48), rgba(9, 9, 12, 0.96)),
+                radial-gradient(circle at 50% 15%, rgba(241, 196, 15, 0.3), transparent 62%),
+                linear-gradient(to bottom, rgba(12, 12, 16, 0.45), rgba(7, 7, 11, 0.97)),
                 url('https://picsum.photos/1600/900?random=202');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            padding: 80px 20px 68px;
+            padding: 84px 20px 70px;
             text-align: center;
-            border-bottom: 2px solid rgba(241, 196, 15, 0.65);
+            border-bottom: 2px solid rgba(241, 196, 15, 0.7);
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
         }
         .modding-header {
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(231, 76, 60, 0.28), transparent 62%),
-                linear-gradient(to bottom, rgba(14, 10, 14, 0.48), rgba(9, 9, 12, 0.96)),
+                radial-gradient(circle at 50% 15%, rgba(231, 76, 60, 0.34), transparent 62%),
+                linear-gradient(to bottom, rgba(14, 10, 14, 0.45), rgba(7, 7, 11, 0.97)),
                 url('https://picsum.photos/1600/900?random=303');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            padding: 80px 20px 68px;
+            padding: 84px 20px 70px;
             text-align: center;
-            border-bottom: 2px solid rgba(231, 76, 60, 0.7);
+            border-bottom: 2px solid rgba(231, 76, 60, 0.75);
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
         }
         .ff-header {
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(255, 140, 0, 0.28), transparent 62%),
-                linear-gradient(to bottom, rgba(18, 12, 8, 0.48), rgba(9, 9, 12, 0.96)),
+                radial-gradient(circle at 50% 15%, rgba(255, 140, 0, 0.34), transparent 62%),
+                linear-gradient(to bottom, rgba(18, 12, 8, 0.45), rgba(7, 7, 11, 0.97)),
                 url('https://picsum.photos/1600/900?random=404');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            padding: 80px 20px 68px;
+            padding: 84px 20px 70px;
             text-align: center;
-            border-bottom: 2px solid rgba(255, 140, 0, 0.75);
+            border-bottom: 2px solid rgba(255, 140, 0, 0.8);
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
         }
         .dhh-header {
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(155, 89, 182, 0.28), transparent 62%),
-                linear-gradient(to bottom, rgba(16, 10, 22, 0.48), rgba(9, 9, 12, 0.96)),
+                radial-gradient(circle at 50% 15%, rgba(155, 89, 182, 0.34), transparent 62%),
+                linear-gradient(to bottom, rgba(16, 10, 22, 0.45), rgba(7, 7, 11, 0.97)),
                 url('https://picsum.photos/1600/900?random=505');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            padding: 80px 20px 68px;
+            padding: 84px 20px 70px;
             text-align: center;
-            border-bottom: 2px solid rgba(241, 196, 15, 0.75);
+            border-bottom: 2px solid rgba(241, 196, 15, 0.8);
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
         }
         .more-info-header h1,
         .modding-header h1,
         .ff-header h1,
         .dhh-header h1 {
             margin: 0;
-            font-size: clamp(1.9rem, 4.5vw, 3rem);
+            font-size: clamp(1.9rem, 4.5vw, 3.1rem);
             color: #ffffff;
-            text-shadow: 0 4px 18px rgba(0, 0, 0, 0.9);
+            text-shadow: 0 5px 22px rgba(0, 0, 0, 0.95);
         }
         .more-info-header p,
         .modding-header p,
         .ff-header p,
-        .dhh-header p { color: #c7c7d1; margin: 12px 0 0; }
+        .dhh-header p { color: #d0d0dc; margin: 12px 0 0; }
 
-        .info-card {
-            background: #14141b;
-            padding: 36px;
-            border-radius: 18px;
-            border-left: 4px solid #f1c40f;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
-            border-right: 1px solid rgba(255, 255, 255, 0.07);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-        }
-        .modding-card {
-            background: #14141b;
-            padding: 36px;
-            border-radius: 18px;
-            border-left: 4px solid #e74c3c;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
-            border-right: 1px solid rgba(255, 255, 255, 0.07);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-        }
-        .ff-card {
-            background: #14141b;
-            padding: 36px;
-            border-radius: 18px;
-            border-left: 4px solid #ff8c00;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
-            border-right: 1px solid rgba(255, 255, 255, 0.07);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-        }
+        .info-card,
+        .modding-card,
+        .ff-card,
         .dhh-card {
-            background: #14141b;
+            background: rgba(20, 20, 29, 0.9);
+            backdrop-filter: blur(12px);
             padding: 36px;
-            border-radius: 18px;
-            border-left: 4px solid #f1c40f;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
-            border-right: 1px solid rgba(255, 255, 255, 0.07);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
         }
+        .info-card { border-left: 4px solid #f1c40f; }
+        .modding-card { border-left: 4px solid #e74c3c; }
+        .ff-card { border-left: 4px solid #ff8c00; }
+        .dhh-card { border-left: 4px solid #f1c40f; }
+
         .info-card h2,
         .modding-card h2,
         .ff-card h2,
@@ -305,22 +340,22 @@
         .info-card p,
         .modding-card p,
         .ff-card p,
-        .dhh-card p { color: #cccccc; line-height: 1.8; }
+        .dhh-card p { color: #d0d0dc; line-height: 1.8; }
 
         /* Unmodified Free Fire Profile Image Showcase */
         .ff-profile-showcase {
-            margin: 22px 0 28px;
-            background: #1a1a24;
-            border-radius: 16px;
-            border: 1px solid rgba(255, 140, 0, 0.45);
+            margin: 24px 0 28px;
+            background: #181824;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 140, 0, 0.5);
             overflow: hidden;
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55), 0 0 24px rgba(255, 140, 0, 0.12);
         }
         .ff-profile-frame {
             width: 100%;
             min-height: 240px;
             position: relative;
-            background: #0e0e14;
+            background: #0c0c12;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -330,6 +365,7 @@
             height: auto;
             object-fit: contain;
             display: block;
+            cursor: zoom-in;
         }
         .ff-upload-fallback {
             text-align: center;
@@ -343,17 +379,18 @@
         }
         .ff-upload-btn {
             display: inline-block;
-            background: #ff8c00;
+            background: linear-gradient(135deg, #ff8c00, #ffb84d);
             color: #09090c;
-            padding: 10px 20px;
+            padding: 10px 22px;
             border-radius: 999px;
             font-weight: 800;
             font-size: 0.9rem;
             cursor: pointer;
-            transition: transform 0.2s ease, background 0.2s ease;
+            box-shadow: 0 6px 20px rgba(255, 140, 0, 0.35);
+            transition: transform 0.2s ease, filter 0.2s ease;
         }
         .ff-upload-btn:hover {
-            background: #ffa333;
+            filter: brightness(1.08);
             transform: translateY(-2px);
         }
         .ff-profile-meta {
@@ -363,7 +400,7 @@
             justify-content: space-between;
             gap: 12px;
             padding: 14px 20px;
-            background: #14141c;
+            background: #13131c;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
         }
         .ff-profile-meta strong {
@@ -378,7 +415,7 @@
         }
         .ff-badge-pill {
             background: rgba(255, 140, 0, 0.14);
-            border: 1px solid rgba(255, 140, 0, 0.4);
+            border: 1px solid rgba(255, 140, 0, 0.42);
             color: #ffb84d;
             padding: 5px 12px;
             border-radius: 999px;
@@ -387,17 +424,132 @@
         }
         .ff-change-photo-label {
             background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.2);
             color: #ffffff;
             padding: 5px 12px;
             border-radius: 999px;
             font-size: 0.78rem;
             font-weight: 700;
             cursor: pointer;
+            transition: all 0.2s ease;
         }
         .ff-change-photo-label:hover {
             border-color: #ff8c00;
             color: #ffb84d;
+        }
+
+        /* Fullscreen Lightbox Modal */
+        #ffLightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 5, 8, 0.92);
+            backdrop-filter: blur(10px);
+            z-index: 3000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            cursor: zoom-out;
+        }
+        #ffLightbox.open { display: flex; }
+        #ffLightbox img {
+            max-width: 96vw;
+            max-height: 90vh;
+            object-fit: contain;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 140, 0, 0.5);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+        }
+
+        /* DHH Search & Filter Controls */
+        .dhh-controls {
+            margin: 22px 0 10px;
+            padding: 18px;
+            background: #14141e;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .dhh-search-row {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .dhh-search-input {
+            flex: 1 1 240px;
+            background: #0d0d14;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 999px;
+            padding: 11px 18px;
+            font-size: 0.92rem;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .dhh-search-input:focus {
+            border-color: #f1c40f;
+            box-shadow: 0 0 16px rgba(241, 196, 15, 0.2);
+        }
+        .dhh-search-input::placeholder { color: #86869a; }
+        .dhh-reset-btn {
+            background: #1e1e2b;
+            color: #d8d8e6;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 999px;
+            padding: 10px 16px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .dhh-reset-btn:hover {
+            border-color: #ff5242;
+            color: #ffffff;
+        }
+        .dhh-filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .dhh-filter-btn {
+            background: #1b1b26;
+            color: #c8c8d8;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 999px;
+            padding: 7px 14px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .dhh-filter-btn:hover {
+            border-color: rgba(241, 196, 15, 0.5);
+            color: #ffffff;
+        }
+        .dhh-filter-btn.active {
+            background: linear-gradient(135deg, #f1c40f, #ff8c00);
+            color: #09090c;
+            border-color: transparent;
+            box-shadow: 0 4px 16px rgba(241, 196, 15, 0.28);
+        }
+        .dhh-results-meta {
+            font-size: 0.84rem;
+            color: #b4b4c8;
+            font-weight: 600;
+        }
+        .dhh-empty-state {
+            display: none;
+            text-align: center;
+            padding: 28px 16px;
+            margin-top: 16px;
+            background: #181822;
+            border-radius: 14px;
+            border: 1px dashed rgba(255, 255, 255, 0.16);
+            color: #c2c2d4;
+            font-size: 0.95rem;
         }
 
         .dhh-group-title {
@@ -407,7 +559,7 @@
             letter-spacing: 1px;
             text-transform: uppercase;
             color: #f1c40f;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.09);
             padding-bottom: 8px;
         }
 
@@ -419,45 +571,46 @@
         }
         .stat-box {
             display: block;
-            background: #1a1a24;
+            background: #191924;
             padding: 24px;
             border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             text-decoration: none;
             color: inherit;
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
             transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
         .stat-box h3 { margin: 0 0 10px; color: #f1c40f; }
-        .stat-box p { margin: 0; color: #bbbbbb; font-size: 0.95rem; line-height: 1.6; }
+        .stat-box p { margin: 0; color: #c2c2d0; font-size: 0.95rem; line-height: 1.6; }
 
         .stat-box.clickable-mod-box {
-            border-color: rgba(231, 76, 60, 0.45);
+            border-color: rgba(231, 76, 60, 0.48);
             cursor: pointer;
         }
         .stat-box.clickable-mod-box:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
             border-color: #e74c3c;
-            box-shadow: 0 12px 28px rgba(231, 76, 60, 0.25);
+            box-shadow: 0 14px 32px rgba(231, 76, 60, 0.28);
         }
 
         .stat-box.clickable-ff-box {
-            border-color: rgba(255, 140, 0, 0.5);
+            border-color: rgba(255, 140, 0, 0.52);
             cursor: pointer;
         }
         .stat-box.clickable-ff-box:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
             border-color: #ff8c00;
-            box-shadow: 0 12px 28px rgba(255, 140, 0, 0.25);
+            box-shadow: 0 14px 32px rgba(255, 140, 0, 0.28);
         }
 
         .stat-box.clickable-dhh-box {
-            border-color: rgba(241, 196, 15, 0.45);
+            border-color: rgba(241, 196, 15, 0.48);
             cursor: pointer;
         }
         .stat-box.clickable-dhh-box:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
             border-color: #f1c40f;
-            box-shadow: 0 12px 28px rgba(241, 196, 15, 0.25);
+            box-shadow: 0 14px 32px rgba(241, 196, 15, 0.28);
         }
 
         .click-tag {
@@ -465,16 +618,12 @@
             margin-top: 12px;
             font-size: 0.8rem;
             font-weight: 700;
-            color: #e74c3c;
+            color: #ff5242;
             letter-spacing: 0.6px;
             text-transform: uppercase;
         }
-        .click-tag.orange {
-            color: #ff8c00;
-        }
-        .click-tag.gold {
-            color: #f1c40f;
-        }
+        .click-tag.orange { color: #ff9c2a; }
+        .click-tag.gold { color: #f7ca18; }
 
         /* DHH Track List */
         .track-list {
@@ -484,25 +633,22 @@
             margin-top: 12px;
         }
         .track-item {
-            background: #1a1a24;
+            background: #191924;
             padding: 14px 16px;
             border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 10px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
         }
-        .track-item strong {
-            color: #ffffff;
-            font-size: 0.95rem;
+        .track-item:hover {
+            transform: translateY(-2px);
+            border-color: rgba(241, 196, 15, 0.45);
         }
-        .track-item span {
-            color: #f1c40f;
-            font-size: 0.78rem;
-            font-weight: 700;
-            text-align: right;
-        }
+        .track-item strong { color: #ffffff; font-size: 0.95rem; }
+        .track-item span { color: #f1c40f; font-size: 0.78rem; font-weight: 700; text-align: right; }
 
         .btn-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
         .btn {
@@ -511,21 +657,129 @@
             border-radius: 999px;
             text-decoration: none;
             font-weight: 700;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
-        .btn-primary { background: #e74c3c; color: #ffffff; }
-        .btn-secondary { background: #1c1c26; color: #f1c40f; border: 1px solid rgba(241, 196, 15, 0.35); }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-primary {
+            background: linear-gradient(135deg, #e74c3c, #ff6b5b);
+            color: #ffffff;
+            box-shadow: 0 8px 22px rgba(231, 76, 60, 0.35);
+        }
+        .btn-secondary {
+            background: #1c1c26;
+            color: #f1c40f;
+            border: 1px solid rgba(241, 196, 15, 0.4);
+        }
 
         footer {
             text-align: center;
-            padding: 30px;
-            background: #070709;
-            color: #666;
-            border-top: 1px solid #1a1a22;
+            padding: 32px;
+            background: #060609;
+            color: #777788;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
             margin-top: 56px;
+            letter-spacing: 1px;
         }
+
+        /* DHH PRIME EXPERIENCE — advanced playlist interface */
+        #dhh-vibes-page .container { max-width: 1120px; }
+        #dhh-vibes-page .dhh-header {
+            min-height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+        }
+        #dhh-vibes-page .dhh-header::before,
+        #dhh-vibes-page .dhh-header::after {
+            content: "";
+            position: absolute;
+            width: 340px; height: 340px;
+            border: 1px solid rgba(241,196,15,.16);
+            border-radius: 50%;
+            z-index: -1;
+            animation: dhhOrbit 18s linear infinite;
+        }
+        #dhh-vibes-page .dhh-header::after {
+            width: 440px; height: 440px;
+            border-color: rgba(155,89,182,.16);
+            animation-direction: reverse;
+            animation-duration: 26s;
+        }
+        @keyframes dhhOrbit { to { transform: rotate(360deg); } }
+        #dhh-vibes-page .dhh-header h1 {
+            font-size: clamp(2.1rem, 6vw, 4.5rem);
+            letter-spacing: .035em;
+            background: linear-gradient(100deg,#fff 10%,#f7ca18 48%,#d8a5ff 90%);
+            -webkit-background-clip: text; background-clip: text;
+            color: transparent;
+            text-shadow: none;
+        }
+        #dhh-vibes-page .dhh-card {
+            padding: clamp(18px,3vw,38px);
+            border: 1px solid rgba(241,196,15,.2);
+            border-left: 3px solid #f1c40f;
+            background: linear-gradient(145deg,rgba(25,22,35,.97),rgba(12,12,19,.97));
+        }
+        .dhh-intro-row { display:flex; align-items:flex-end; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+        .dhh-eyebrow { color:#c6a7ff; font-size:.72rem; letter-spacing:.2em; font-weight:900; text-transform:uppercase; }
+        .dhh-intro-row h2 { margin:7px 0 8px; font-size:clamp(1.5rem,3vw,2.2rem); }
+        .dhh-live-pill { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid rgba(66,220,155,.3); border-radius:999px; color:#8cf0c0; font-size:.76rem; font-weight:800; letter-spacing:.08em; }
+        .dhh-live-pill::before { content:""; width:7px;height:7px;border-radius:50%;background:#48d597;box-shadow:0 0 12px #48d597; }
+        .dhh-stat-strip { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:22px 0; }
+        .dhh-stat { padding:15px 17px; border-radius:15px; background:linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.018)); border:1px solid rgba(255,255,255,.09); }
+        .dhh-stat strong { display:block; color:#f7ca18; font-size:1.5rem; }
+        .dhh-stat span { color:#aaaabd; font-size:.76rem; text-transform:uppercase; letter-spacing:.12em; }
+        .dhh-now-playing { display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:16px; padding:18px; margin:20px 0; border-radius:18px; background:radial-gradient(circle at 10% 20%,rgba(155,89,182,.22),transparent 50%),linear-gradient(110deg,#1d1928,#12121c); border:1px solid rgba(190,150,255,.24); }
+        .dhh-artwork { width:66px;height:66px;border-radius:15px;display:grid;place-items:center;font-size:1.8rem;background:linear-gradient(135deg,#6b35a3,#e74c3c 65%,#f1c40f);box-shadow:0 8px 25px rgba(0,0,0,.4); }
+        .dhh-now-playing small { color:#b6a0d8; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+        .dhh-now-playing strong { display:block; color:#fff; font-size:1.1rem; margin:4px 0; }
+        .dhh-now-playing span { color:#aaaabd; font-size:.85rem; }
+        .dhh-player-actions { display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
+        .dhh-action-btn { border:1px solid rgba(255,255,255,.14); background:#242132; color:#f5f1ff; border-radius:999px; padding:9px 13px; font-weight:800; cursor:pointer; transition:.2s ease; }
+        .dhh-action-btn:hover { border-color:#f1c40f; transform:translateY(-2px); }
+        .dhh-action-btn.primary { background:linear-gradient(135deg,#f1c40f,#ff9d35); color:#17120a; border:0; }
+        .dhh-controls { background:rgba(8,8,14,.72); border-color:rgba(190,150,255,.18); }
+        .dhh-search-input { border-radius:13px; min-height:44px; }
+        .dhh-filter-btn { border-radius:10px; }
+        .dhh-tools-row { display:flex; gap:9px; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+        .dhh-sort-select { background:#0d0d14;color:#eee;border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:9px 12px; }
+        .dhh-fav-toggle { display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,90,130,.35);background:rgba(255,70,120,.08);color:#ff9db9;border-radius:10px;padding:9px 12px;font-weight:800;cursor:pointer; }
+        .dhh-fav-toggle.active { background:rgba(255,70,120,.2);border-color:#ff6b96; }
+        .track-item { position:relative; min-height:64px; padding:12px 13px; background:linear-gradient(135deg,#1b1a27,#14141e); }
+        .track-item.dhh-selected { border-color:#c6a7ff; box-shadow:0 0 0 1px rgba(198,167,255,.22),0 8px 24px rgba(0,0,0,.25); }
+        .dhh-track-main { min-width:0; display:flex; flex-direction:column; gap:4px; }
+        .dhh-track-main strong { overflow-wrap:anywhere; }
+        .dhh-track-main span { color:#a7a5b8; font-size:.76rem; }
+        .dhh-track-actions { display:flex; align-items:center; gap:7px; flex-shrink:0; }
+        .dhh-track-actions button,.dhh-track-actions a { width:31px;height:31px;display:grid;place-items:center;border-radius:9px;border:1px solid rgba(255,255,255,.1);background:#242332;color:#e8e5f0;text-decoration:none;cursor:pointer;font-size:.9rem; }
+        .dhh-track-actions button.favorited { color:#ff719c;border-color:rgba(255,113,156,.45); }
+        .dhh-track-actions a:hover,.dhh-track-actions button:hover { border-color:#f1c40f; }
+        .dhh-group-title { color:#d6baff; border-color:rgba(198,167,255,.2); }
+        .dhh-results-meta { color:#c6a7ff; }
+        .dhh-empty-state { border-color:rgba(198,167,255,.35); }
+        @media(max-width:650px) {
+            .dhh-stat-strip { grid-template-columns:1fr 1fr 1fr; gap:7px; }
+            .dhh-stat { padding:11px 9px; }
+            .dhh-stat strong { font-size:1.15rem; }
+            .dhh-stat span { font-size:.62rem; letter-spacing:.06em; }
+            .dhh-now-playing { grid-template-columns:auto 1fr; }
+            .dhh-player-actions { grid-column:1/-1; justify-content:flex-start; }
+            .track-item { align-items:flex-start; }
+            .dhh-track-actions { align-self:center; }
+        }
+        @media(prefers-reduced-motion:reduce) {
+            #dhh-vibes-page *, #dhh-vibes-page *::before, #dhh-vibes-page *::after { animation-duration:.01ms!important; transition-duration:.01ms!important; }
+        }
+
     </style>
 </head>
 <body>
+
+    <div id="scrollProgress"></div>
 
     <div id="main-page">
         <header>
@@ -789,7 +1043,7 @@
     <div id="dhh-vibes-page">
         <header class="dhh-header">
             <div class="header-badge">Desi Hip-Hop Playlist</div>
-            <h1>DHH RAP VIBES &amp; KR$NA ROTATION 🎤</h1>
+            <h1>DHH RAP VIBES &amp; ROTATION 🎤</h1>
             <p>The soundtrack behind late-night coding, web builds, and game modding</p>
         </header>
 
@@ -801,69 +1055,201 @@
 
         <div class="container">
             <div class="dhh-card">
-                <h2>Full KR$NA &amp; DHH Rotation</h2>
-                <p>
-                    Nothing boosts focus during web development and game modding like high-energy <span class="highlight-gold">Desi Hip-Hop (DHH)</span> beats and sharp lyricism. Here is the complete <span class="highlight-red">KR$NA</span> tracklist on rotation:
-                </p>
-
-                <div class="dhh-group-title">🔥 Iconic Singles &amp; Collabs</div>
-                <div class="track-list">
-                    <div class="track-item"><strong>No Cap</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Seedha Makeover</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Makasam</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Maharani</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Vyanjan</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>I Guess</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Prarthana</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Hola Amigo</strong><span>KR$NA × Seedhe Maut</span></div>
-                    <div class="track-item"><strong>Khatta Flow</strong><span>Seedhe Maut × KR$NA</span></div>
-                    <div class="track-item"><strong>Joota Japani</strong><span>KR$NA × Umair</span></div>
-                    <div class="track-item"><strong>Saza-E-Maut</strong><span>Raftaar × KR$NA</span></div>
-                    <div class="track-item"><strong>Quarantine</strong><span>KR$NA × Young Stunners</span></div>
-                    <div class="track-item"><strong>Farak Nahi Padta</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>NGL</strong><span>KR$NA × Talhah Yunus</span></div>
-                    <div class="track-item"><strong>Freeverse Feast (Langar)</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Lil Bunty</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Machayenge 4</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Untouchable</strong><span>KR$NA</span></div>
-                    <div class="track-item"><strong>Roll Up</strong><span>KR$NA × Badshah</span></div>
-                    <div class="track-item"><strong>Ykwim</strong><span>KR$NA × Karan Aujla</span></div>
+                <div class="dhh-intro-row">
+                    <div>
+                        <div class="dhh-eyebrow">SHIVANSH PRIME • SOUND CULTURE</div>
+                        <h2>KR$NA &amp; Emiway Bantai Rotation</h2>
+                        <p>Desi Hip-Hop picks, album cuts and repeat-worthy tracks — all in one curated corner.</p>
+                    </div>
+                    <span class="dhh-live-pill">YOUR DHH HUB</span>
                 </div>
 
-                <div class="dhh-group-title">💿 Still Here (Album — 2021)</div>
-                <div class="track-list">
-                    <div class="track-item"><strong>Still Here (Intro)</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>Roll Up</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>Dream</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>Saza-E-Maut</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>Fall Off</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>Living Legend</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>What's My Name</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>Villain</strong><span>Still Here</span></div>
-                    <div class="track-item"><strong>Na Hai Time</strong><span>Still Here</span></div>
+                <div class="dhh-stat-strip" aria-label="Playlist overview">
+                    <div class="dhh-stat"><strong id="dhhTrackTotal">—</strong><span>Tracks listed</span></div>
+                    <div class="dhh-stat"><strong id="dhhFavoriteTotal">0</strong><span>Your favourites</span></div>
+                    <div class="dhh-stat"><strong>03</strong><span>Featured artists</span></div>
                 </div>
 
-                <div class="dhh-group-title">⚡ Time Will Tell, Far From Over &amp; For The Day Ones</div>
-                <div class="track-list">
-                    <div class="track-item"><strong>Kaha Tak</strong><span>Time Will Tell EP</span></div>
-                    <div class="track-item"><strong>NGL</strong><span>Time Will Tell EP</span></div>
-                    <div class="track-item"><strong>Been a While</strong><span>Time Will Tell EP</span></div>
-                    <div class="track-item"><strong>Prarthana</strong><span>Far From Over EP</span></div>
-                    <div class="track-item"><strong>Still Standing</strong><span>Far From Over EP</span></div>
-                    <div class="track-item"><strong>Wanna Know</strong><span>Far From Over EP</span></div>
-                    <div class="track-item"><strong>Some of Us</strong><span>Far From Over EP</span></div>
-                    <div class="track-item"><strong>Hola Amigo</strong><span>Far From Over EP</span></div>
-                    <div class="track-item"><strong>What's Up</strong><span>For The Day Ones EP</span></div>
-                    <div class="track-item"><strong>Stay Away</strong><span>For The Day Ones EP</span></div>
-                    <div class="track-item"><strong>Role Model</strong><span>For The Day Ones EP</span></div>
+                <section class="dhh-now-playing" aria-live="polite" aria-label="Selected track">
+                    <div class="dhh-artwork" aria-hidden="true">♫</div>
+                    <div>
+                        <small>NOW IN THE SPOTLIGHT</small>
+                        <strong id="dhhNowTitle">Choose a track to start your rotation</strong>
+                        <span id="dhhNowArtist">Your playlist, your picks.</span>
+                    </div>
+                    <div class="dhh-player-actions">
+                        <button type="button" class="dhh-action-btn" id="dhhShuffleBtn">⤨ Shuffle pick</button>
+                        <a class="dhh-action-btn primary" id="dhhOpenNow" href="https://www.youtube.com/@NotShivanshPrime" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+                    </div>
+                </section>
+
+                <div class="dhh-controls">
+                    <div class="dhh-search-row">
+                        <input type="search" id="dhhSearchInput" class="dhh-search-input" placeholder="Search song, artist, album, or year (e.g., Makasam, Still Here, Emiway)..." aria-label="Search DHH tracks">
+                        <button type="button" id="dhhResetBtn" class="dhh-reset-btn">Reset</button>
+                    </div>
+                    <div class="dhh-filter-row" role="group" aria-label="Filter by artist or era">
+                        <button type="button" class="dhh-filter-btn active" data-filter="all">All Tracks</button>
+                        <button type="button" class="dhh-filter-btn" data-filter="krsna">KR$NA</button>
+                        <button type="button" class="dhh-filter-btn" data-filter="emiway">Emiway Bantai</button>
+                        <button type="button" class="dhh-filter-btn" data-filter="raftaar">Raftaar</button>
+                        <button type="button" class="dhh-filter-btn" data-filter="singles">Singles &amp; Collabs</button>
+                        <button type="button" class="dhh-filter-btn" data-filter="albums">Albums &amp; EPs</button>
+                    </div>
+                    <div class="dhh-tools-row">
+                        <div id="dhhResultsMeta" class="dhh-results-meta">Showing all tracks</div>
+                        <div class="dhh-tools-row">
+                            <button type="button" class="dhh-fav-toggle" id="dhhFavToggle" aria-pressed="false">♡ Favourites only</button>
+                            <label class="dhh-eyebrow" for="dhhSortSelect">SORT</label>
+                            <select id="dhhSortSelect" class="dhh-sort-select" aria-label="Sort tracks">
+                                <option value="default">Original order</option>
+                                <option value="az">A – Z</option>
+                                <option value="za">Z – A</option>
+                            </select>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="dhh-group-title">🕰️ Sellout Era (2014)</div>
-                <div class="track-list">
-                    <div class="track-item"><strong>Sellout</strong><span>Sellout</span></div>
-                    <div class="track-item"><strong>Last Night</strong><span>Sellout</span></div>
-                    <div class="track-item"><strong>Trippin</strong><span>Sellout</span></div>
-                    <div class="track-item"><strong>Kaisa Mera Desh</strong><span>Sellout</span></div>
+                <div class="dhh-section" data-artist="krsna" data-era="singles">
+                    <div class="dhh-group-title">🔥 KR$NA — Iconic Singles &amp; Collabs</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>No Cap</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Seedha Makeover</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Makasam</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Maharani</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Vyanjan</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>I Guess</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Prarthana</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Hola Amigo</strong><span>KR$NA × Seedhe Maut</span></div>
+                        <div class="track-item"><strong>Khatta Flow</strong><span>Seedhe Maut × KR$NA</span></div>
+                        <div class="track-item"><strong>Joota Japani</strong><span>KR$NA × Umair</span></div>
+                        <div class="track-item"><strong>Saza-E-Maut</strong><span>Raftaar × KR$NA</span></div>
+                        <div class="track-item"><strong>Quarantine</strong><span>KR$NA × Young Stunners</span></div>
+                        <div class="track-item"><strong>Farak Nahi Padta</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>NGL</strong><span>KR$NA × Talhah Yunus</span></div>
+                        <div class="track-item"><strong>Freeverse Feast (Langar)</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Lil Bunty</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Machayenge 4</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Untouchable</strong><span>KR$NA</span></div>
+                        <div class="track-item"><strong>Roll Up</strong><span>KR$NA × Badshah</span></div>
+                        <div class="track-item"><strong>Ykwim</strong><span>KR$NA × Karan Aujla</span></div>
+                    </div>
+                </div>
+
+                <div class="dhh-section" data-artist="krsna" data-era="albums">
+                    <div class="dhh-group-title">💿 KR$NA — Still Here (Album — 2021)</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>Still Here (Intro)</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>Roll Up</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>Dream</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>Saza-E-Maut</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>Fall Off</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>Living Legend</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>What's My Name</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>Villain</strong><span>Still Here</span></div>
+                        <div class="track-item"><strong>Na Hai Time</strong><span>Still Here</span></div>
+                    </div>
+                </div>
+
+                <div class="dhh-section" data-artist="krsna" data-era="albums">
+                    <div class="dhh-group-title">⚡ KR$NA — Time Will Tell, Far From Over &amp; For The Day Ones</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>Kaha Tak</strong><span>Time Will Tell EP</span></div>
+                        <div class="track-item"><strong>NGL</strong><span>Time Will Tell EP</span></div>
+                        <div class="track-item"><strong>Been a While</strong><span>Time Will Tell EP</span></div>
+                        <div class="track-item"><strong>Prarthana</strong><span>Far From Over EP</span></div>
+                        <div class="track-item"><strong>Still Standing</strong><span>Far From Over EP</span></div>
+                        <div class="track-item"><strong>Wanna Know</strong><span>Far From Over EP</span></div>
+                        <div class="track-item"><strong>Some of Us</strong><span>Far From Over EP</span></div>
+                        <div class="track-item"><strong>Hola Amigo</strong><span>Far From Over EP</span></div>
+                        <div class="track-item"><strong>What's Up</strong><span>For The Day Ones EP</span></div>
+                        <div class="track-item"><strong>Stay Away</strong><span>For The Day Ones EP</span></div>
+                        <div class="track-item"><strong>Role Model</strong><span>For The Day Ones EP</span></div>
+                    </div>
+                </div>
+
+                <div class="dhh-section" data-artist="krsna" data-era="albums">
+                    <div class="dhh-group-title">🕰️ KR$NA — Sellout Era (2014)</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>Sellout</strong><span>Sellout</span></div>
+                        <div class="track-item"><strong>Last Night</strong><span>Sellout</span></div>
+                        <div class="track-item"><strong>Trippin</strong><span>Sellout</span></div>
+                        <div class="track-item"><strong>Kaisa Mera Desh</strong><span>Sellout</span></div>
+                    </div>
+                </div>
+
+                <div class="dhh-section" data-artist="emiway" data-era="singles">
+                    <div class="dhh-group-title">🎤 Emiway Bantai — Anthems &amp; Classics</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>Machayenge</strong><span>Single (2019)</span></div>
+                        <div class="track-item"><strong>Firse Machayenge</strong><span>Single (2020)</span></div>
+                        <div class="track-item"><strong>Machayenge 3</strong><span>Emiway Bantai</span></div>
+                        <div class="track-item"><strong>Machayenge 4</strong><span>Emiway Bantai</span></div>
+                        <div class="track-item"><strong>Samajh Mein Aaya Kya?</strong><span>Single (2018)</span></div>
+                        <div class="track-item"><strong>Company</strong><span>Emiway Bantai</span></div>
+                        <div class="track-item"><strong>Giraftaar</strong><span>Emiway Bantai</span></div>
+                        <div class="track-item"><strong>Kya Bolti Public</strong><span>Emiway Bantai × Young Galib</span></div>
+                        <div class="track-item"><strong>Bad Munda</strong><span>Jass Manak × Emiway Bantai</span></div>
+                        <div class="track-item"><strong>Jamaica to India</strong><span>Emiway Bantai × Chris Gayle</span></div>
+                        <div class="track-item"><strong>Zindagi Mast Hai</strong><span>Emiway Bantai</span></div>
+                        <div class="track-item"><strong>Kya Total ?</strong><span>Emiway Bantai</span></div>
+                        <div class="track-item"><strong>One Hai Re Bhai</strong><span>Emiway Bantai</span></div>
+                        <div class="track-item"><strong>Mat Kar Lala</strong><span>FTSTTS</span></div>
+                        <div class="track-item"><strong>Hawa</strong><span>FTSTTS</span></div>
+                        <div class="track-item"><strong>King Of Indian Hip Hop</strong><span>Emiway Bantai</span></div>
+                    </div>
+                </div>
+
+                <div class="dhh-section" data-artist="emiway" data-era="albums">
+                    <div class="dhh-group-title">💿 Emiway Bantai — Albums, EPs &amp; Recent Drops</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>Malum Hai Na</strong><span>Album (2021)</span></div>
+                        <div class="track-item"><strong>8 Saal</strong><span>Album (2022)</span></div>
+                        <div class="track-item"><strong>King Of The Streets</strong><span>Album (2023)</span></div>
+                        <div class="track-item"><strong>Dhund Ke Dikha</strong><span>EP (2020)</span></div>
+                        <div class="track-item"><strong>FTSTTS</strong><span>Album (2025)</span></div>
+                        <div class="track-item"><strong>Sorat</strong><span>Single (2025)</span></div>
+                        <div class="track-item"><strong>CNSTNCY</strong><span>Album (2026)</span></div>
+                        <div class="track-item"><strong>TRAP AIBA</strong><span>Single / EP (2026)</span></div>
+                        <div class="track-item"><strong>GANG GANG</strong><span>Trap Aiba (2026)</span></div>
+                        <div class="track-item"><strong>SUMWALI DAAV</strong><span>Trap Aiba (2026)</span></div>
+                        <div class="track-item"><strong>BOLRA HAI SADAK</strong><span>Single (2026)</span></div>
+                        <div class="track-item"><strong>Choozay</strong><span>Udta Teer (2026)</span></div>
+                    </div>
+                </div>
+
+
+                <div class="dhh-section" data-artist="raftaar" data-era="singles">
+                    <div class="dhh-group-title">⚡ Raftaar — Signature Singles &amp; Collaborations</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>Swag Mera Desi</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>Baby Marvake Maanegi</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>Sheikh Chilli</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>Dhaakad</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>MAIN WAHI HOON</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>All Black</strong><span>Raftaar × Sukhe</span></div>
+                        <div class="track-item"><strong>Ghana Kasoota</strong><span>Raftaar × Surbhi Jyoti</span></div>
+                        <div class="track-item"><strong>Mantoiyat</strong><span>Raftaar × Deep Kalsi</span></div>
+                        <div class="track-item"><strong>Black Sheep</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>Never Back Down</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>Ice</strong><span>Raftaar</span></div>
+                        <div class="track-item"><strong>Feeling You</strong><span>Raftaar × Harjas</span></div>
+                    </div>
+                </div>
+
+                <div class="dhh-section" data-artist="raftaar" data-era="albums">
+                    <div class="dhh-group-title">💿 Raftaar — Hard Drive Vol. 1 &amp; Album Picks</div>
+                    <div class="track-list">
+                        <div class="track-item"><strong>Hard Drive</strong><span>Hard Drive Vol. 1</span></div>
+                        <div class="track-item"><strong>Ghana Kasoota</strong><span>Hard Drive Vol. 1</span></div>
+                        <div class="track-item"><strong>Woh Raat</strong><span>Hard Drive Vol. 1</span></div>
+                        <div class="track-item"><strong>Qatal</strong><span>Hard Drive Vol. 1</span></div>
+                        <div class="track-item"><strong>Jashan-E-Hip-Hop</strong><span>Raftaar</span></div>
+                    </div>
+                </div>
+
+                <div id="dhhEmptyState" class="dhh-empty-state">
+                    No matching tracks found. Try another keyword or click <strong>Reset</strong>.
                 </div>
 
                 <div class="btn-row">
@@ -872,6 +1258,11 @@
                 </div>
             </div>
         </div>
+    </div>
+
+    <!-- FULLSCREEN IMAGE LIGHTBOX -->
+    <div id="ffLightbox" onclick="closeLightbox()">
+        <img id="ffLightboxImg" src="" alt="Full Free Fire Profile">
     </div>
 
     <footer>
@@ -883,6 +1274,9 @@
             const fileInput = document.getElementById('ffFileInput');
             const imgEl = document.getElementById('ffProfileImg');
             const fallbackBox = document.getElementById('ffFallbackBox');
+            const progressBar = document.getElementById('scrollProgress');
+            const lightbox = document.getElementById('ffLightbox');
+            const lightboxImg = document.getElementById('ffLightboxImg');
 
             const savedImg = localStorage.getItem('shivansh_ff_profile_img');
             if (savedImg) {
@@ -907,10 +1301,281 @@
                 };
                 reader.readAsDataURL(file);
             });
+
+            imgEl.addEventListener('click', function () {
+                if (!imgEl.src || imgEl.style.display === 'none') return;
+                lightboxImg.src = imgEl.src;
+                lightbox.classList.add('open');
+            });
+
+            window.closeLightbox = function () {
+                lightbox.classList.remove('open');
+            };
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeLightbox();
+            });
+
+            // Live Search & Artist/Era Filter for DHH Page
+            const searchInput = document.getElementById('dhhSearchInput');
+            const resetBtn = document.getElementById('dhhResetBtn');
+            const filterBtns = document.querySelectorAll('.dhh-filter-btn');
+            const dhhSections = document.querySelectorAll('.dhh-section');
+            const resultsMeta = document.getElementById('dhhResultsMeta');
+            const emptyState = document.getElementById('dhhEmptyState');
+            let activeFilter = 'all';
+
+            function applyDhhFilters() {
+                const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+                let visibleCount = 0;
+                let totalCount = 0;
+
+                dhhSections.forEach(function (section) {
+                    const artist = section.getAttribute('data-artist') || '';
+                    const era = section.getAttribute('data-era') || '';
+                    const sectionTitleEl = section.querySelector('.dhh-group-title');
+                    const groupTitleText = sectionTitleEl ? sectionTitleEl.textContent.toLowerCase() : '';
+                    const items = section.querySelectorAll('.track-item');
+
+                    const filterMatches =
+                        activeFilter === 'all' ||
+                        activeFilter === artist ||
+                        activeFilter === era;
+
+                    let visibleInSection = 0;
+
+                    items.forEach(function (item) {
+                        totalCount += 1;
+                        const titleEl = item.querySelector('strong');
+                        const metaEl = item.querySelector('span');
+                        const itemText = (
+                            (titleEl ? titleEl.textContent : '') + ' ' +
+                            (metaEl ? metaEl.textContent : '') + ' ' +
+                            groupTitleText
+                        ).toLowerCase();
+
+                        const searchMatches = !query || itemText.indexOf(query) !== -1;
+                        const showItem = filterMatches && searchMatches;
+
+                        item.style.display = showItem ? 'flex' : 'none';
+                        if (showItem) {
+                            visibleInSection += 1;
+                            visibleCount += 1;
+                        }
+                    });
+
+                    section.style.display = visibleInSection > 0 ? 'block' : 'none';
+                });
+
+                if (resultsMeta) {
+                    resultsMeta.textContent = 'Showing ' + visibleCount + ' of ' + totalCount + ' tracks';
+                }
+                if (emptyState) {
+                    emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+                }
+            }
+
+            if (searchInput) {
+                searchInput.addEventListener('input', applyDhhFilters);
+            }
+
+            filterBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    filterBtns.forEach(function (b) { b.classList.remove('active'); });
+                    btn.classList.add('active');
+                    activeFilter = btn.getAttribute('data-filter') || 'all';
+                    applyDhhFilters();
+                });
+            });
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function () {
+                    if (searchInput) searchInput.value = '';
+                    activeFilter = 'all';
+                    favoritesOnly = false;
+                    if (favoriteToggle) {
+                        favoriteToggle.classList.remove('active');
+                        favoriteToggle.setAttribute('aria-pressed', 'false');
+                        favoriteToggle.textContent = '♡ Favourites only';
+                    }
+                    filterBtns.forEach(function (b) {
+                        b.classList.toggle('active', b.getAttribute('data-filter') === 'all');
+                    });
+                    applyDhhFilters();
+                });
+            }
+
+            applyDhhFilters();
+
+            // DHH PRIME: favourites, track selection, shuffle and sorting.
+            const dhhTrackItems = Array.from(document.querySelectorAll('#dhh-vibes-page .track-item'));
+            const favoriteKey = 'shivansh_prime_dhh_favorites_v1';
+            let favorites = [];
+            try { favorites = JSON.parse(localStorage.getItem(favoriteKey) || '[]'); } catch (err) { favorites = []; }
+            const favoriteSet = new Set(favorites);
+            const favoriteToggle = document.getElementById('dhhFavToggle');
+            const favoriteTotal = document.getElementById('dhhFavoriteTotal');
+            const trackTotal = document.getElementById('dhhTrackTotal');
+            const sortSelect = document.getElementById('dhhSortSelect');
+            const shuffleBtn = document.getElementById('dhhShuffleBtn');
+            const nowTitle = document.getElementById('dhhNowTitle');
+            const nowArtist = document.getElementById('dhhNowArtist');
+            const openNow = document.getElementById('dhhOpenNow');
+            let favoritesOnly = false;
+            const originalPositions = new Map();
+
+            function trackKey(item) {
+                return (item.querySelector('strong')?.textContent || '').trim() + '|' +
+                       (item.querySelector('span')?.textContent || '').trim();
+            }
+            function saveFavorites() {
+                try { localStorage.setItem(favoriteKey, JSON.stringify(Array.from(favoriteSet))); } catch (err) {}
+                if (favoriteTotal) favoriteTotal.textContent = favoriteSet.size;
+            }
+            function selectTrack(item) {
+                if (!item) return;
+                dhhTrackItems.forEach(el => el.classList.toggle('dhh-selected', el === item));
+                const title = item.querySelector('strong')?.textContent?.trim() || 'Selected track';
+                const artist = item.querySelector('span')?.textContent?.trim() || 'Desi Hip-Hop';
+                if (nowTitle) nowTitle.textContent = title;
+                if (nowArtist) nowArtist.textContent = artist;
+                if (openNow) openNow.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(title + ' ' + artist);
+            }
+            function refreshFavoriteButtons() {
+                dhhTrackItems.forEach(item => {
+                    const key = trackKey(item);
+                    const button = item.querySelector('.dhh-favorite-btn');
+                    if (button) {
+                        const active = favoriteSet.has(key);
+                        button.classList.toggle('favorited', active);
+                        button.textContent = active ? '♥' : '♡';
+                        button.setAttribute('aria-label', active ? 'Remove from favourites' : 'Add to favourites');
+                    }
+                });
+                saveFavorites();
+            }
+
+            dhhTrackItems.forEach((item, index) => {
+                originalPositions.set(item, index);
+                const titleEl = item.querySelector('strong');
+                const artistEl = item.querySelector('span');
+                if (!titleEl || !artistEl) return;
+                const title = titleEl.textContent.trim();
+                const artist = artistEl.textContent.trim();
+                const main = document.createElement('div');
+                main.className = 'dhh-track-main';
+                titleEl.parentNode.insertBefore(main, titleEl);
+                main.appendChild(titleEl);
+                main.appendChild(artistEl);
+
+                const actions = document.createElement('div');
+                actions.className = 'dhh-track-actions';
+                const favorite = document.createElement('button');
+                favorite.type = 'button';
+                favorite.className = 'dhh-favorite-btn';
+                favorite.textContent = '♡';
+                favorite.addEventListener('click', event => {
+                    event.stopPropagation();
+                    const key = trackKey(item);
+                    if (favoriteSet.has(key)) favoriteSet.delete(key); else favoriteSet.add(key);
+                    refreshFavoriteButtons();
+                    applyDhhFilters();
+                });
+                const open = document.createElement('a');
+                open.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(title + ' ' + artist);
+                open.target = '_blank';
+                open.rel = 'noopener noreferrer';
+                open.textContent = '↗';
+                open.setAttribute('aria-label', 'Search this track on YouTube');
+                actions.append(favorite, open);
+                item.appendChild(actions);
+                item.tabIndex = 0;
+                item.setAttribute('role', 'button');
+                item.setAttribute('aria-label', 'Select ' + title + ' by ' + artist);
+                item.addEventListener('click', event => {
+                    if (event.target.closest('a,button')) return;
+                    selectTrack(item);
+                });
+                item.addEventListener('keydown', event => {
+                    if ((event.key === 'Enter' || event.key === ' ') && !event.target.closest('a,button')) {
+                        event.preventDefault(); selectTrack(item);
+                    }
+                });
+            });
+
+            if (trackTotal) trackTotal.textContent = dhhTrackItems.length;
+            refreshFavoriteButtons();
+
+            if (favoriteToggle) {
+                favoriteToggle.addEventListener('click', function () {
+                    favoritesOnly = !favoritesOnly;
+                    favoriteToggle.classList.toggle('active', favoritesOnly);
+                    favoriteToggle.setAttribute('aria-pressed', String(favoritesOnly));
+                    favoriteToggle.textContent = favoritesOnly ? '♥ Showing favourites' : '♡ Favourites only';
+                    applyDhhFilters();
+                });
+            }
+
+            if (sortSelect) {
+                sortSelect.addEventListener('change', function () {
+                    document.querySelectorAll('#dhh-vibes-page .dhh-section').forEach(section => {
+                        const list = section.querySelector('.track-list');
+                        if (!list) return;
+                        const items = Array.from(list.querySelectorAll('.track-item'));
+                        items.sort((a, b) => {
+                            if (sortSelect.value === 'az') return trackKey(a).localeCompare(trackKey(b));
+                            if (sortSelect.value === 'za') return trackKey(b).localeCompare(trackKey(a));
+                            return originalPositions.get(a) - originalPositions.get(b);
+                        });
+                        items.forEach(item => list.appendChild(item));
+                    });
+                });
+            }
+
+            if (shuffleBtn) {
+                shuffleBtn.addEventListener('click', function () {
+                    const candidates = dhhTrackItems.filter(item => {
+                        const visible = item.style.display !== 'none' && item.closest('.dhh-section')?.style.display !== 'none';
+                        return visible && (!favoritesOnly || favoriteSet.has(trackKey(item)));
+                    });
+                    if (!candidates.length) {
+                        if (resultsMeta) resultsMeta.textContent = 'No tracks available for this shuffle. Adjust your filters.';
+                        return;
+                    }
+                    selectTrack(candidates[Math.floor(Math.random() * candidates.length)]);
+                });
+            }
+
+            // Extend the existing live filters without changing the original artist/era groups.
+            const originalApplyDhhFilters = applyDhhFilters;
+            applyDhhFilters = function () {
+                originalApplyDhhFilters();
+                if (favoritesOnly) {
+                    let visible = 0;
+                    dhhSections.forEach(section => {
+                        let sectionVisible = 0;
+                        section.querySelectorAll('.track-item').forEach(item => {
+                            if (item.style.display !== 'none' && !favoriteSet.has(trackKey(item))) item.style.display = 'none';
+                            if (item.style.display !== 'none') { sectionVisible++; visible++; }
+                        });
+                        section.style.display = sectionVisible ? 'block' : 'none';
+                    });
+                    if (emptyState) emptyState.style.display = visible === 0 ? 'block' : 'none';
+                    if (resultsMeta) resultsMeta.textContent = 'Showing ' + visible + ' favourite tracks';
+                }
+            };
+
+            function updateProgress() {
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+                progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+            }
+
+            window.addEventListener('scroll', updateProgress, { passive: true });
+            window.addEventListener('hashchange', updateProgress);
+            updateProgress();
         })();
     </script>
 
 </body>
 </html>
-```[cite: 2]
-
