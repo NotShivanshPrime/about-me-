@@ -18,9 +18,9 @@
         header {
             position: relative;
             background-image:
-                radial-gradient(circle at 50% 20%, rgba(231, 76, 60, 0.22), transparent 60%),
-                linear-gradient(to bottom, rgba(9, 9, 12, 0.35), rgba(9, 9, 12, 0.96)),
-                url('https://picsum.photos/1600/900');
+                radial-gradient(circle at 50% 18%, rgba(231, 76, 60, 0.28), transparent 62%),
+                linear-gradient(to bottom, rgba(9, 9, 12, 0.42), rgba(9, 9, 12, 0.96)),
+                url('https://picsum.photos/1600/900?random=101');
             background-size: cover;
             background-position: center 30%;
             background-repeat: no-repeat;
@@ -176,17 +176,20 @@
         /* Pure CSS Multi-Page Switch via :target */
         #more-info-page,
         #game-modding-page,
+        #free-fire-page,
         #dhh-vibes-page {
             display: none;
         }
         #more-info-page:target,
         #game-modding-page:target,
+        #free-fire-page:target,
         #dhh-vibes-page:target {
             display: block;
             animation: fadeInPage 0.45s ease;
         }
         body:has(#more-info-page:target) #main-page,
         body:has(#game-modding-page:target) #main-page,
+        body:has(#free-fire-page:target) #main-page,
         body:has(#dhh-vibes-page:target) #main-page {
             display: none;
         }
@@ -198,32 +201,65 @@
         }
 
         .more-info-header {
-            background: linear-gradient(to bottom, rgba(241, 196, 15, 0.16), #09090c);
+            background-image:
+                radial-gradient(circle at 50% 15%, rgba(241, 196, 15, 0.24), transparent 62%),
+                linear-gradient(to bottom, rgba(12, 12, 16, 0.48), rgba(9, 9, 12, 0.96)),
+                url('https://picsum.photos/1600/900?random=202');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
             padding: 80px 20px 68px;
             text-align: center;
             border-bottom: 2px solid rgba(241, 196, 15, 0.65);
         }
         .modding-header {
-            background: linear-gradient(to bottom, rgba(231, 76, 60, 0.2), #09090c);
+            background-image:
+                radial-gradient(circle at 50% 15%, rgba(231, 76, 60, 0.28), transparent 62%),
+                linear-gradient(to bottom, rgba(14, 10, 14, 0.48), rgba(9, 9, 12, 0.96)),
+                url('https://picsum.photos/1600/900?random=303');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
             padding: 80px 20px 68px;
             text-align: center;
             border-bottom: 2px solid rgba(231, 76, 60, 0.7);
         }
+        .ff-header {
+            background-image:
+                radial-gradient(circle at 50% 15%, rgba(255, 140, 0, 0.28), transparent 62%),
+                linear-gradient(to bottom, rgba(18, 12, 8, 0.48), rgba(9, 9, 12, 0.96)),
+                url('https://picsum.photos/1600/900?random=404');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 80px 20px 68px;
+            text-align: center;
+            border-bottom: 2px solid rgba(255, 140, 0, 0.75);
+        }
         .dhh-header {
-            background: linear-gradient(to bottom, rgba(155, 89, 182, 0.24), #09090c);
+            background-image:
+                radial-gradient(circle at 50% 15%, rgba(155, 89, 182, 0.28), transparent 62%),
+                linear-gradient(to bottom, rgba(16, 10, 22, 0.48), rgba(9, 9, 12, 0.96)),
+                url('https://picsum.photos/1600/900?random=505');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
             padding: 80px 20px 68px;
             text-align: center;
             border-bottom: 2px solid rgba(241, 196, 15, 0.75);
         }
         .more-info-header h1,
         .modding-header h1,
+        .ff-header h1,
         .dhh-header h1 {
             margin: 0;
             font-size: clamp(1.9rem, 4.5vw, 3rem);
             color: #ffffff;
+            text-shadow: 0 4px 18px rgba(0, 0, 0, 0.9);
         }
         .more-info-header p,
         .modding-header p,
+        .ff-header p,
         .dhh-header p { color: #c7c7d1; margin: 12px 0 0; }
 
         .info-card {
@@ -244,6 +280,15 @@
             border-right: 1px solid rgba(255, 255, 255, 0.07);
             border-bottom: 1px solid rgba(255, 255, 255, 0.07);
         }
+        .ff-card {
+            background: #14141b;
+            padding: 36px;
+            border-radius: 18px;
+            border-left: 4px solid #ff8c00;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            border-right: 1px solid rgba(255, 255, 255, 0.07);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+        }
         .dhh-card {
             background: #14141b;
             padding: 36px;
@@ -255,10 +300,108 @@
         }
         .info-card h2,
         .modding-card h2,
+        .ff-card h2,
         .dhh-card h2 { margin-top: 0; color: #ffffff; }
         .info-card p,
         .modding-card p,
+        .ff-card p,
         .dhh-card p { color: #cccccc; line-height: 1.8; }
+
+        /* Free Fire Profile Banner Showcase */
+        .ff-profile-showcase {
+            margin: 22px 0 28px;
+            background: #1a1a24;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 140, 0, 0.45);
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+        }
+        .ff-profile-crop {
+            width: 100%;
+            min-height: 240px;
+            max-height: 360px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(135deg, #161622, #241710);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .ff-profile-crop img {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+            object-position: 62% 38%;
+            display: block;
+        }
+        .ff-upload-fallback {
+            text-align: center;
+            padding: 36px 20px;
+            display: none;
+        }
+        .ff-upload-fallback p {
+            margin: 0 0 14px;
+            color: #d6d6e0;
+            font-size: 0.95rem;
+        }
+        .ff-upload-btn {
+            display: inline-block;
+            background: #ff8c00;
+            color: #09090c;
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+        .ff-upload-btn:hover {
+            background: #ffa333;
+            transform: translateY(-2px);
+        }
+        .ff-profile-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 20px;
+            background: #14141c;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .ff-profile-meta strong {
+            color: #ffffff;
+            font-size: 1rem;
+        }
+        .ff-profile-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+        .ff-badge-pill {
+            background: rgba(255, 140, 0, 0.14);
+            border: 1px solid rgba(255, 140, 0, 0.4);
+            color: #ffb84d;
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+        .ff-change-photo-label {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: #ffffff;
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .ff-change-photo-label:hover {
+            border-color: #ff8c00;
+            color: #ffb84d;
+        }
 
         .dhh-group-title {
             margin: 28px 0 12px;
@@ -288,7 +431,7 @@
             transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
         .stat-box h3 { margin: 0 0 10px; color: #f1c40f; }
-        .stat-box p { margin: 0; color: #bbbbbb; font-size: 0.95rem; }
+        .stat-box p { margin: 0; color: #bbbbbb; font-size: 0.95rem; line-height: 1.6; }
 
         .stat-box.clickable-mod-box {
             border-color: rgba(231, 76, 60, 0.45);
@@ -298,6 +441,16 @@
             transform: translateY(-5px);
             border-color: #e74c3c;
             box-shadow: 0 12px 28px rgba(231, 76, 60, 0.25);
+        }
+
+        .stat-box.clickable-ff-box {
+            border-color: rgba(255, 140, 0, 0.5);
+            cursor: pointer;
+        }
+        .stat-box.clickable-ff-box:hover {
+            transform: translateY(-5px);
+            border-color: #ff8c00;
+            box-shadow: 0 12px 28px rgba(255, 140, 0, 0.25);
         }
 
         .stat-box.clickable-dhh-box {
@@ -318,6 +471,9 @@
             color: #e74c3c;
             letter-spacing: 0.6px;
             text-transform: uppercase;
+        }
+        .click-tag.orange {
+            color: #ff8c00;
         }
         .click-tag.gold {
             color: #f1c40f;
@@ -436,7 +592,7 @@
                 <a href="#more-info-page" class="interactive-link-card info-card">
                     <div class="card-content">
                         <div class="brand-icon info-color">⚡</div>
-                        <h3>Want More Info Click heare</h3>
+                        <h3>Want More Info? Click Here</h3>
                         <p>Click here to open a new page with more details.</p>
                     </div>
                 </a>
@@ -506,7 +662,7 @@
         <header class="modding-header">
             <div class="header-badge">Modding Lab &amp; Logs</div>
             <h1>GAME MODDING ARCHIVE 🕹️</h1>
-            <p>Custom tweaks, game data experiments, and behind-the-scenes builds</p>
+            <p>Favorite games, custom tweaks, game data experiments, and behind-the-scenes builds</p>
         </header>
 
         <nav>
@@ -517,11 +673,33 @@
 
         <div class="container">
             <div class="modding-card">
-                <h2>Game Modding &amp; Reverse-Engineering</h2>
+                <h2>Game Modding &amp; Favorite Games</h2>
                 <p>
-                    Welcome to the <span class="highlight-red">SHIVANSH PRIME</span> Game Modding Lab! Here you can showcase your custom game experiments, unlocked resource setups (<span class="highlight-gold">unlimited diamonds &amp; gold</span> sandboxes), and upcoming modding projects.
+                    Welcome to the <span class="highlight-red">SHIVANSH PRIME</span> Game Modding Lab! Here you can explore my favorite games—<span class="highlight-gold">Minecraft</span>, <span class="highlight-gold">Free Fire</span>, and <span class="highlight-gold">COD</span>—alongside custom setups, experiments, and showcase highlights.
                 </p>
 
+                <div class="dhh-group-title">🎮 Favorite Games</div>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h3>🧱 Minecraft</h3>
+                        <p>Exploring worlds, custom packs, mechanics experiments, and creative sandbox builds.</p>
+                        <span class="click-tag">Sandbox &amp; Packs</span>
+                    </div>
+
+                    <a href="#free-fire-page" class="stat-box clickable-ff-box">
+                        <h3>🔥 Free Fire</h3>
+                        <p>Fast-paced matches, custom setups, and gameplay highlights on the channel.</p>
+                        <span class="click-tag orange">Battle Royale — Click to Open →</span>
+                    </a>
+
+                    <div class="stat-box">
+                        <h3>🎯 COD (Call of Duty)</h3>
+                        <p>Tactical action, loadouts, modes, and intense match sessions.</p>
+                        <span class="click-tag">Shooter &amp; Action</span>
+                    </div>
+                </div>
+
+                <div class="dhh-group-title">🧪 Modding &amp; Lab Highlights</div>
                 <div class="stats-grid">
                     <div class="stat-box">
                         <h3>💎 Resource Tweaks</h3>
@@ -533,13 +711,78 @@
                     </div>
                     <div class="stat-box">
                         <h3>🎬 YouTube Showcases</h3>
-                        <p>Watch walkthroughs and modding highlights directly on the official channel.</p>
+                        <p>Watch walkthroughs, gameplay moments, and modding highlights on the official channel.</p>
                     </div>
                 </div>
 
                 <div class="btn-row">
                     <a href="#more-info-page" class="btn btn-primary">← Back to More Info</a>
                     <a href="https://www.youtube.com/@NotShivanshPrime" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch on YouTube</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FREE FIRE PAGE -->
+    <div id="free-fire-page">
+        <header class="ff-header">
+            <div class="header-badge">Battle Royale Showcase</div>
+            <h1>FREE FIRE HUB</h1>
+            <p>Competitive matches, custom configurations, and featured gameplay highlights</p>
+        </header>
+
+        <nav>
+            <a href="#game-modding-page">← Back to Game Modding</a>
+            <a href="#">Home</a>
+            <a href="https://www.youtube.com/@NotShivanshPrime" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </nav>
+
+        <div class="container">
+            <div class="ff-card">
+                <h2>SHIVANSH PRIME — Free Fire Division</h2>
+                <p>
+                    Welcome to the <span class="highlight-gold">Free Fire</span> section. This page presents competitive <span class="highlight-red">Battle Royale</span> and Clash Squad sessions, customized HUD and sensitivity configurations, and selected gameplay highlights.
+                </p>
+
+                <!-- CROPPED FREE FIRE PROFILE IMAGE -->
+                <div class="ff-profile-showcase">
+                    <div class="ff-profile-crop">
+                        <img id="ffProfileImg" src="freefire-profile.jpg" alt="Shivansh Free Fire MAX Profile" onerror="this.style.display='none'; document.getElementById('ffFallbackBox').style.display='block';">
+                        <div id="ffFallbackBox" class="ff-upload-fallback">
+                            <p>Select a Free Fire profile screenshot using the button below to display it here, or save the image file as <strong>freefire-profile.jpg</strong> in the same directory as this page:</p>
+                            <label for="ffFileInput" class="ff-upload-btn">Select Profile Screenshot</label>
+                        </div>
+                    </div>
+                    <input type="file" id="ffFileInput" accept="image/*" style="display:none;">
+                    <div class="ff-profile-meta">
+                        <strong>IGN: SHIVANSH | Free Fire MAX</strong>
+                        <div class="ff-profile-badges">
+                            <span class="ff-badge-pill">Lv. 48</span>
+                            <span class="ff-badge-pill">UID: 9433750239</span>
+                            <span class="ff-badge-pill">Heroic Emblem</span>
+                            <label for="ffFileInput" class="ff-change-photo-label">Change Image</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h3>Battle Royale &amp; Clash Squad</h3>
+                        <p>Ranked matches, tactical squad plays, and high-pressure rounds.</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>Custom Configurations</h3>
+                        <p>Refined controls, tailored HUD layouts, and responsive movement settings.</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>Channel Highlights</h3>
+                        <p>Featured match clips and compilations published on <span class="highlight-gold">@NotShivanshPrime</span>.</p>
+                    </div>
+                </div>
+
+                <div class="btn-row">
+                    <a href="#game-modding-page" class="btn btn-primary">← Back to Game Modding</a>
+                    <a href="https://www.youtube.com/@NotShivanshPrime" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View on YouTube</a>
                 </div>
             </div>
         </div>
@@ -637,6 +880,38 @@
     <footer>
         © SHIVANSH PRIME
     </footer>
+
+    <script>
+        (function () {
+            const fileInput = document.getElementById('ffFileInput');
+            const imgEl = document.getElementById('ffProfileImg');
+            const fallbackBox = document.getElementById('ffFallbackBox');
+
+            const savedImg = localStorage.getItem('shivansh_ff_profile_img');
+            if (savedImg) {
+                imgEl.src = savedImg;
+                imgEl.style.display = 'block';
+                fallbackBox.style.display = 'none';
+            }
+
+            fileInput.addEventListener('change', function (e) {
+                const file = e.target.files && e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = function (event) {
+                    const dataUrl = event.target.result;
+                    imgEl.src = dataUrl;
+                    imgEl.style.display = 'block';
+                    fallbackBox.style.display = 'none';
+                    try {
+                        localStorage.setItem('shivansh_ff_profile_img', dataUrl);
+                    } catch (err) {
+                    }
+                };
+                reader.readAsDataURL(file);
+            });
+        })();
+    </script>
 
 </body>
 </html>
