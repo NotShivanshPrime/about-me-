@@ -3,82 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SHIVANSH PRIME</title>
+    <meta name="description" content="The official digital portfolio of Shivansh Prime — web projects, gaming interests, and Desi Hip-Hop.">
+    <meta name="theme-color" content="#090a0f">
+    <meta name="color-scheme" content="dark">
+    <title>SHIVANSH PRIME — Digital Portfolio</title>
     <style>
-        html { scroll-behavior: smooth; }
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 86px; }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #07070b;
+            background-color: #07080d;
             background-image:
-                linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                radial-gradient(circle at 80% 25%, rgba(231, 76, 60, 0.08), transparent 45%),
-                radial-gradient(circle at 20% 75%, rgba(241, 196, 15, 0.06), transparent 45%);
-            background-size: 42px 42px, 42px 42px, 100% 100%, 100% 100%;
-            color: #eeeeee;
+                radial-gradient(ellipse at 50% -15%, rgba(255, 85, 77, 0.14), transparent 55%),
+                radial-gradient(circle at 85% 25%, rgba(242, 189, 88, 0.06), transparent 45%),
+                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+            background-size: auto, auto, 44px 44px, 44px 44px;
+            color: #f4f5f8;
+            line-height: 1.65;
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
         }
 
-        /* Extreme Scroll Progress Bar */
+        a { color: inherit; }
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, label:focus-visible {
+            outline: 2px solid #f2bd58;
+            outline-offset: 3px;
+        }
+
+        /* Scroll Progress Bar */
         #scrollProgress {
             position: fixed;
             top: 0;
             left: 0;
             height: 3px;
             width: 0%;
-            background: linear-gradient(90deg, #ff3b30, #f1c40f, #ff8c00);
-            box-shadow: 0 0 14px rgba(255, 140, 0, 0.85);
+            background: linear-gradient(90deg, #ff554d, #f2bd58, #ff9d35);
+            box-shadow: 0 0 14px rgba(242, 189, 88, 0.55);
             z-index: 2000;
             transition: width 0.08s linear;
         }
 
         header {
             position: relative;
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
             background-image:
-                radial-gradient(circle at 50% 18%, rgba(231, 76, 60, 0.35), transparent 62%),
-                linear-gradient(to bottom, rgba(7, 7, 11, 0.35), rgba(7, 7, 11, 0.97)),
+                radial-gradient(circle at 50% 18%, rgba(231, 76, 60, 0.34), transparent 62%),
+                linear-gradient(to bottom, rgba(7, 8, 13, 0.36), rgba(7, 8, 13, 0.97)),
                 url('https://picsum.photos/1600/900?random=101');
             background-size: cover;
             background-position: center 30%;
             background-repeat: no-repeat;
-            padding: 115px 20px 98px;
+            padding: 108px 20px 92px;
             text-align: center;
-            border-bottom: 2px solid rgba(231, 76, 60, 0.75);
-            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.75);
+            border-bottom: 1px solid rgba(255, 85, 77, 0.35);
+            box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
         }
 
         .header-badge {
             display: inline-block;
-            padding: 6px 16px;
+            padding: 6px 14px;
             margin-bottom: 16px;
             border-radius: 999px;
-            background: rgba(255, 255, 255, 0.07);
+            background: rgba(242, 189, 88, 0.08);
             backdrop-filter: blur(10px);
-            border: 1px solid rgba(241, 196, 15, 0.35);
-            color: #f1c40f;
-            font-size: 0.78rem;
+            border: 1px solid rgba(242, 189, 88, 0.32);
+            color: #f2bd58;
+            font-size: 0.72rem;
             font-weight: 800;
-            letter-spacing: 2.2px;
+            letter-spacing: 0.16em;
             text-transform: uppercase;
-            box-shadow: 0 0 20px rgba(241, 196, 15, 0.15);
         }
 
         header h1 {
-            font-size: clamp(2.15rem, 5.2vw, 3.8rem);
-            letter-spacing: 3.5px;
+            font-size: clamp(2.2rem, 6vw, 4.4rem);
+            letter-spacing: -0.04em;
+            line-height: 1.06;
             margin: 0;
-            text-shadow: 0 6px 26px rgba(0, 0, 0, 0.95), 0 0 28px rgba(231, 76, 60, 0.35);
+            text-shadow: 0 8px 28px rgba(0, 0, 0, 0.75);
             font-weight: 900;
             color: #ffffff;
         }
 
         header .subtitle {
             max-width: 640px;
-            margin: 14px auto 0;
-            color: #d2d2de;
-            font-size: 1.02rem;
+            margin: 16px auto 0;
+            color: #c2c6d4;
+            font-size: clamp(0.98rem, 2vw, 1.1rem);
             line-height: 1.65;
         }
 
@@ -87,102 +104,100 @@
         nav {
             display: flex;
             justify-content: center;
-            gap: 10px;
+            gap: 8px;
             flex-wrap: wrap;
-            background: rgba(14, 14, 20, 0.82);
-            backdrop-filter: blur(14px);
+            background: rgba(11, 13, 20, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
             padding: 12px 16px;
             position: sticky;
             top: 0;
             z-index: 1000;
             border-bottom: 1px solid rgba(255, 255, 255, 0.09);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
         }
         nav a {
-            color: #d0d0dc;
-            padding: 8px 18px;
-            border-radius: 999px;
+            color: #c2c6d4;
+            padding: 8px 16px;
+            border-radius: 10px;
             text-decoration: none;
             font-weight: 700;
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             border: 1px solid transparent;
-            transition: all 0.22s ease;
+            transition: all 0.2s ease;
         }
         nav a:hover {
             color: #ffffff;
-            background: rgba(231, 76, 60, 0.22);
-            border-color: rgba(231, 76, 60, 0.5);
-            box-shadow: 0 0 16px rgba(231, 76, 60, 0.28);
+            background: rgba(255, 85, 77, 0.14);
+            border-color: rgba(255, 85, 77, 0.35);
             transform: translateY(-1px);
         }
 
         .container {
-            max-width: 920px;
-            margin: 40px auto;
-            padding: 0 20px;
+            width: min(1040px, calc(100% - 36px));
+            max-width: 1040px;
+            margin: 48px auto;
+            padding: 0;
         }
         .section-title {
             text-align: center;
-            font-size: 1.75rem;
+            font-size: clamp(1.45rem, 3vw, 1.9rem);
             color: #ffffff;
             margin-bottom: 26px;
-            letter-spacing: 2.5px;
+            letter-spacing: -0.02em;
             text-transform: uppercase;
             font-weight: 900;
-            text-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
         }
 
         .about-box {
-            background: rgba(20, 20, 29, 0.88);
+            background: linear-gradient(145deg, rgba(23, 26, 36, 0.96), rgba(14, 16, 23, 0.96));
             backdrop-filter: blur(12px);
-            padding: 38px;
-            border-radius: 18px;
-            border-left: 4px solid #e74c3c;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            border-right: 1px solid rgba(255, 255, 255, 0.08);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+            padding: clamp(24px, 4vw, 40px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-left: 3px solid #ff554d;
+            box-shadow: 0 20px 55px rgba(0, 0, 0, 0.36);
         }
         .about-box p {
-            font-size: 1.06rem;
+            font-size: 1.02rem;
             line-height: 1.82;
-            color: #d2d2dc;
-            margin-bottom: 22px;
+            color: #c7cbd8;
+            margin-bottom: 20px;
             margin-top: 0;
         }
-        .highlight-red { color: #ff5242; font-weight: 700; }
-        .highlight-gold { color: #f7ca18; font-weight: 700; }
+        .about-box p:last-of-type { margin-bottom: 24px; }
+        .highlight-red { color: #ff766e; font-weight: 700; }
+        .highlight-gold { color: #f2bd58; font-weight: 700; }
 
         .prime-attributes {
             display: flex;
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 10px;
             padding: 0;
             list-style: none;
             margin: 0;
         }
         .prime-attributes li {
-            background: #1c1c28;
-            color: #f5f5fc;
-            padding: 9px 18px;
+            background: rgba(255, 255, 255, 0.035);
+            color: #f0f2f8;
+            padding: 8px 15px;
             border-radius: 999px;
             font-weight: 700;
-            font-size: 0.85rem;
-            border: 1px solid rgba(231, 76, 60, 0.4);
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
-            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+            font-size: 0.84rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
         }
         .prime-attributes li:hover {
             transform: translateY(-2px);
-            border-color: #f1c40f;
-            box-shadow: 0 6px 18px rgba(241, 196, 15, 0.2);
+            border-color: rgba(242, 189, 88, 0.55);
+            background: rgba(242, 189, 88, 0.08);
         }
 
         .social-contact-grid, .more-info-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 24px;
-            margin-top: 20px;
+            gap: 20px;
+            margin-top: 18px;
         }
 
         .interactive-link-card {
@@ -190,38 +205,39 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            background: rgba(20, 20, 29, 0.9);
+            min-height: 220px;
+            background: linear-gradient(145deg, rgba(23, 26, 36, 0.95), rgba(14, 16, 23, 0.96));
             backdrop-filter: blur(10px);
-            padding: 42px 24px;
+            padding: 36px 24px;
             border-radius: 20px;
             border: 1px solid rgba(255, 255, 255, 0.09);
             text-decoration: none;
             color: #ffffff;
-            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
-            transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+            box-shadow: 0 14px 38px rgba(0, 0, 0, 0.3);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
-        .interactive-link-card:hover { transform: translateY(-7px); }
+        .interactive-link-card:hover { transform: translateY(-5px); }
         .interactive-link-card.youtube-card:hover {
-            border-color: #ff0000;
-            box-shadow: 0 18px 40px rgba(255, 0, 0, 0.24);
+            border-color: rgba(255, 58, 58, 0.65);
+            box-shadow: 0 18px 42px rgba(255, 0, 0, 0.18);
         }
         .interactive-link-card.instagram-card:hover {
-            border-color: #e1306c;
-            box-shadow: 0 18px 40px rgba(225, 48, 108, 0.24);
+            border-color: rgba(255, 71, 133, 0.65);
+            box-shadow: 0 18px 42px rgba(225, 48, 108, 0.18);
         }
         .interactive-link-card.info-card:hover {
-            border-color: #f1c40f;
-            box-shadow: 0 18px 40px rgba(241, 196, 15, 0.24);
+            border-color: rgba(242, 189, 88, 0.65);
+            box-shadow: 0 18px 42px rgba(242, 189, 88, 0.18);
         }
 
         .card-content { text-align: center; }
-        .brand-icon { font-size: 3.4rem; margin-bottom: 14px; display: inline-block; }
-        .yt-color { color: #ff2a2a; filter: drop-shadow(0 0 12px rgba(255, 0, 0, 0.45)); }
-        .ig-color { color: #ff4785; filter: drop-shadow(0 0 12px rgba(225, 48, 108, 0.45)); }
-        .info-color { color: #f7ca18; filter: drop-shadow(0 0 12px rgba(241, 196, 15, 0.45)); }
+        .brand-icon { font-size: 3rem; margin-bottom: 12px; display: inline-block; }
+        .yt-color { color: #ff3b3b; }
+        .ig-color { color: #ff5792; }
+        .info-color { color: #f2bd58; }
 
-        .interactive-link-card h3 { font-size: 1.55rem; margin: 0 0 10px; font-weight: 800; }
-        .interactive-link-card p { font-size: 0.95rem; color: #bcbcd0; margin: 0; line-height: 1.6; }
+        .interactive-link-card h3 { font-size: 1.45rem; margin: 0 0 10px; font-weight: 800; letter-spacing: -0.02em; }
+        .interactive-link-card p { font-size: 0.94rem; color: #b5b9c8; margin: 0; line-height: 1.65; }
 
         /* Pure CSS Multi-Page Switch via :target */
         #more-info-page,
@@ -235,7 +251,7 @@
         #free-fire-page:target,
         #dhh-vibes-page:target {
             display: block;
-            animation: fadeInPage 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+            animation: fadeInPage 0.35s ease;
         }
         body:has(#more-info-page:target) #main-page,
         body:has(#game-modding-page:target) #main-page,
@@ -245,117 +261,158 @@
         }
 
         @keyframes fadeInPage {
-            0% { opacity: 0; transform: scale(0.97) translateY(16px); }
-            100% { opacity: 1; transform: scale(1) translateY(0); }
+            0% { opacity: 0; transform: translateY(10px); }
+            100% { opacity: 1; transform: translateY(0); }
         }
 
-        .more-info-header {
-            background-image:
-                radial-gradient(circle at 50% 15%, rgba(241, 196, 15, 0.3), transparent 62%),
-                linear-gradient(to bottom, rgba(12, 12, 16, 0.45), rgba(7, 7, 11, 0.97)),
-                url('https://picsum.photos/1600/900?random=202');
+        .more-info-header,
+        .modding-header,
+        .ff-header {
+            min-height: 290px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
             padding: 84px 20px 70px;
             text-align: center;
-            border-bottom: 2px solid rgba(241, 196, 15, 0.7);
-            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+        }
+        .more-info-header {
+            background-image:
+                radial-gradient(circle at 50% 15%, rgba(242, 189, 88, 0.25), transparent 62%),
+                linear-gradient(to bottom, rgba(10, 11, 17, 0.45), rgba(7, 8, 13, 0.97)),
+                url('https://picsum.photos/1600/900?random=202');
+            border-bottom: 1px solid rgba(242, 189, 88, 0.45);
         }
         .modding-header {
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(231, 76, 60, 0.34), transparent 62%),
-                linear-gradient(to bottom, rgba(14, 10, 14, 0.45), rgba(7, 7, 11, 0.97)),
+                radial-gradient(circle at 50% 15%, rgba(255, 85, 77, 0.28), transparent 62%),
+                linear-gradient(to bottom, rgba(12, 10, 15, 0.45), rgba(7, 8, 13, 0.97)),
                 url('https://picsum.photos/1600/900?random=303');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            padding: 84px 20px 70px;
-            text-align: center;
-            border-bottom: 2px solid rgba(231, 76, 60, 0.75);
-            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+            border-bottom: 1px solid rgba(255, 85, 77, 0.45);
         }
         .ff-header {
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(255, 140, 0, 0.34), transparent 62%),
-                linear-gradient(to bottom, rgba(18, 12, 8, 0.45), rgba(7, 7, 11, 0.97)),
+                radial-gradient(circle at 50% 15%, rgba(255, 157, 53, 0.28), transparent 62%),
+                linear-gradient(to bottom, rgba(15, 11, 8, 0.45), rgba(7, 8, 13, 0.97)),
                 url('https://picsum.photos/1600/900?random=404');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            padding: 84px 20px 70px;
-            text-align: center;
-            border-bottom: 2px solid rgba(255, 140, 0, 0.8);
-            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+            border-bottom: 1px solid rgba(255, 157, 53, 0.48);
         }
+
+        /* DHH Header — Distinct & excluded from random wallpaper rotation */
         .dhh-header {
+            min-height: 260px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(155, 89, 182, 0.34), transparent 62%),
-                linear-gradient(to bottom, rgba(16, 10, 22, 0.45), rgba(7, 7, 11, 0.97)),
-                url('https://picsum.photos/1600/900?random=505');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
+                radial-gradient(circle at 50% 15%, rgba(241, 196, 15, 0.24), transparent 60%),
+                linear-gradient(135deg, #161124 0%, #0d0e16 55%, #1c1018 100%);
             padding: 84px 20px 70px;
             text-align: center;
-            border-bottom: 2px solid rgba(241, 196, 15, 0.8);
-            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+            border-bottom: 1px solid rgba(241, 196, 15, 0.45);
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
         }
+        #dhh-vibes-page .dhh-header::before,
+        #dhh-vibes-page .dhh-header::after {
+            content: "";
+            position: absolute;
+            width: 340px;
+            height: 340px;
+            border: 1px solid rgba(241, 196, 15, 0.16);
+            border-radius: 50%;
+            z-index: -1;
+            animation: dhhOrbit 18s linear infinite;
+        }
+        #dhh-vibes-page .dhh-header::after {
+            width: 440px;
+            height: 440px;
+            border-color: rgba(155, 89, 182, 0.16);
+            animation-direction: reverse;
+            animation-duration: 26s;
+        }
+        @keyframes dhhOrbit { to { transform: rotate(360deg); } }
+
         .more-info-header h1,
         .modding-header h1,
-        .ff-header h1,
-        .dhh-header h1 {
+        .ff-header h1 {
             margin: 0;
-            font-size: clamp(1.9rem, 4.5vw, 3.1rem);
+            font-size: clamp(1.95rem, 4.8vw, 3.35rem);
+            letter-spacing: -0.03em;
             color: #ffffff;
-            text-shadow: 0 5px 22px rgba(0, 0, 0, 0.95);
+            text-shadow: 0 5px 22px rgba(0, 0, 0, 0.85);
+            font-weight: 900;
+        }
+        #dhh-vibes-page .dhh-header h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5.8vw, 4.2rem);
+            letter-spacing: 0.025em;
+            font-weight: 900;
+            background: linear-gradient(100deg, #ffffff 10%, #f7ca18 48%, #d8a5ff 90%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: none;
         }
         .more-info-header p,
         .modding-header p,
         .ff-header p,
-        .dhh-header p { color: #d0d0dc; margin: 12px 0 0; }
+        .dhh-header p {
+            max-width: 640px;
+            color: #c2c6d4;
+            margin: 12px auto 0;
+        }
 
         .info-card,
         .modding-card,
         .ff-card,
         .dhh-card {
-            background: rgba(20, 20, 29, 0.9);
+            background: linear-gradient(145deg, rgba(23, 26, 36, 0.96), rgba(14, 16, 23, 0.96));
             backdrop-filter: blur(12px);
-            padding: 36px;
+            padding: clamp(20px, 3.5vw, 40px);
             border-radius: 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            border-right: 1px solid rgba(255, 255, 255, 0.08);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-left: 3px solid #ff554d;
+            box-shadow: 0 20px 55px rgba(0, 0, 0, 0.38);
         }
-        .info-card { border-left: 4px solid #f1c40f; }
-        .modding-card { border-left: 4px solid #e74c3c; }
-        .ff-card { border-left: 4px solid #ff8c00; }
-        .dhh-card { border-left: 4px solid #f1c40f; }
+        .info-card { border-left-color: #f2bd58; }
+        .ff-card { border-left-color: #ff9d35; }
+        #dhh-vibes-page .dhh-card {
+            border: 1px solid rgba(241, 196, 15, 0.2);
+            border-left: 3px solid #f1c40f;
+            background: linear-gradient(145deg, rgba(25, 22, 35, 0.97), rgba(12, 12, 19, 0.97));
+        }
 
         .info-card h2,
         .modding-card h2,
         .ff-card h2,
-        .dhh-card h2 { margin-top: 0; color: #ffffff; }
+        .dhh-card h2 { margin-top: 0; color: #ffffff; letter-spacing: -0.02em; }
         .info-card p,
         .modding-card p,
         .ff-card p,
-        .dhh-card p { color: #d0d0dc; line-height: 1.8; }
+        .dhh-card p { color: #c2c6d4; line-height: 1.8; }
 
-        /* Unmodified Free Fire Profile Image Showcase */
+        /* Unmodified Free Fire Profile & HUD Showcase */
         .ff-profile-showcase {
             margin: 24px 0 28px;
-            background: #181824;
+            background: #141620;
             border-radius: 18px;
-            border: 1px solid rgba(255, 140, 0, 0.5);
+            border: 1px solid rgba(255, 157, 53, 0.35);
             overflow: hidden;
-            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55), 0 0 24px rgba(255, 140, 0, 0.12);
+            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45);
         }
         .ff-profile-frame {
             width: 100%;
             min-height: 240px;
             position: relative;
-            background: #0c0c12;
+            background: #0b0c12;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -386,11 +443,11 @@
             font-weight: 800;
             font-size: 0.9rem;
             cursor: pointer;
-            box-shadow: 0 6px 20px rgba(255, 140, 0, 0.35);
+            box-shadow: 0 6px 20px rgba(255, 140, 0, 0.3);
             transition: transform 0.2s ease, filter 0.2s ease;
         }
         .ff-upload-btn:hover {
-            filter: brightness(1.08);
+            filter: brightness(1.06);
             transform: translateY(-2px);
         }
         .ff-profile-meta {
@@ -400,13 +457,10 @@
             justify-content: space-between;
             gap: 12px;
             padding: 14px 20px;
-            background: #13131c;
+            background: #10121a;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
         }
-        .ff-profile-meta strong {
-            color: #ffffff;
-            font-size: 1rem;
-        }
+        .ff-profile-meta strong { color: #ffffff; font-size: 1rem; }
         .ff-profile-badges {
             display: flex;
             flex-wrap: wrap;
@@ -415,16 +469,40 @@
         }
         .ff-badge-pill {
             background: rgba(255, 140, 0, 0.14);
-            border: 1px solid rgba(255, 140, 0, 0.42);
+            border: 1px solid rgba(255, 140, 0, 0.38);
             color: #ffb84d;
             padding: 5px 12px;
             border-radius: 999px;
             font-size: 0.8rem;
             font-weight: 700;
         }
+        .ff-hud-code-pill {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            letter-spacing: 0.03em;
+            user-select: all;
+        }
+        .ff-copy-uid-btn {
+            background: linear-gradient(135deg, #ff9d35, #f2bd58);
+            border: 0;
+            color: #090a0f;
+            padding: 5px 13px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: transform 0.2s ease, filter 0.2s ease;
+        }
+        .ff-copy-uid-btn:hover {
+            filter: brightness(1.06);
+            transform: translateY(-1px);
+        }
+        .ff-copy-uid-btn.copied {
+            background: linear-gradient(135deg, #48d597, #2cb67d);
+            color: #07120d;
+        }
         .ff-change-photo-label {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.16);
             color: #ffffff;
             padding: 5px 12px;
             border-radius: 999px;
@@ -434,7 +512,7 @@
             transition: all 0.2s ease;
         }
         .ff-change-photo-label:hover {
-            border-color: #ff8c00;
+            border-color: #ff9d35;
             color: #ffb84d;
         }
 
@@ -461,13 +539,107 @@
             box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
         }
 
-        /* DHH Search & Filter Controls */
-        .dhh-controls {
-            margin: 22px 0 10px;
+        /* DHH Prime Experience Controls & Deck */
+        .dhh-intro-row {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+        .dhh-eyebrow {
+            color: #c6a7ff;
+            font-size: 0.72rem;
+            letter-spacing: 0.2em;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+        .dhh-intro-row h2 { margin: 7px 0 8px; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+        .dhh-live-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 13px;
+            border: 1px solid rgba(66, 220, 155, 0.32);
+            background: rgba(72, 213, 151, 0.08);
+            border-radius: 999px;
+            color: #8cf0c0;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+        }
+        .dhh-live-pill::before {
+            content: "";
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #48d597;
+            box-shadow: 0 0 12px #48d597;
+        }
+        .dhh-stat-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin: 22px 0;
+        }
+        .dhh-stat {
+            padding: 15px 17px;
+            border-radius: 15px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.018));
+            border: 1px solid rgba(255, 255, 255, 0.09);
+        }
+        .dhh-stat strong { display: block; color: #f7ca18; font-size: 1.45rem; }
+        .dhh-stat span { color: #aaaabd; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; }
+
+        .dhh-now-playing {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            gap: 16px;
             padding: 18px;
-            background: #14141e;
+            margin: 20px 0;
+            border-radius: 18px;
+            background: radial-gradient(circle at 10% 20%, rgba(155, 89, 182, 0.22), transparent 50%), linear-gradient(110deg, #1d1928, #12121c);
+            border: 1px solid rgba(190, 150, 255, 0.24);
+        }
+        .dhh-artwork {
+            width: 64px;
+            height: 64px;
+            border-radius: 15px;
+            display: grid;
+            place-items: center;
+            font-size: 1.75rem;
+            background: linear-gradient(135deg, #6b35a3, #e74c3c 65%, #f1c40f);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        }
+        .dhh-now-playing small { color: #b6a0d8; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+        .dhh-now-playing strong { display: block; color: #fff; font-size: 1.08rem; margin: 4px 0; }
+        .dhh-now-playing span { color: #aaaabd; font-size: 0.85rem; }
+        .dhh-player-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+        .dhh-action-btn {
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: #242132;
+            color: #f5f1ff;
+            border-radius: 999px;
+            padding: 9px 14px;
+            font-weight: 800;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .dhh-action-btn:hover { border-color: #f1c40f; transform: translateY(-2px); }
+        .dhh-action-btn.primary {
+            background: linear-gradient(135deg, #f1c40f, #ff9d35);
+            color: #17120a;
+            border: 0;
+        }
+
+        .dhh-controls {
+            margin: 22px 0 12px;
+            padding: 18px;
+            background: rgba(8, 8, 14, 0.72);
             border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(190, 150, 255, 0.18);
             display: flex;
             flex-direction: column;
             gap: 14px;
@@ -480,11 +652,12 @@
         }
         .dhh-search-input {
             flex: 1 1 240px;
+            min-height: 44px;
             background: #0d0d14;
             color: #ffffff;
             border: 1px solid rgba(255, 255, 255, 0.14);
-            border-radius: 999px;
-            padding: 11px 18px;
+            border-radius: 13px;
+            padding: 11px 16px;
             font-size: 0.92rem;
             outline: none;
             transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -498,17 +671,15 @@
             background: #1e1e2b;
             color: #d8d8e6;
             border: 1px solid rgba(255, 255, 255, 0.14);
-            border-radius: 999px;
+            border-radius: 10px;
             padding: 10px 16px;
             font-size: 0.82rem;
             font-weight: 700;
             cursor: pointer;
             transition: all 0.2s ease;
         }
-        .dhh-reset-btn:hover {
-            border-color: #ff5242;
-            color: #ffffff;
-        }
+        .dhh-reset-btn:hover { border-color: #ff5242; color: #ffffff; }
+
         .dhh-filter-row {
             display: flex;
             flex-wrap: wrap;
@@ -518,28 +689,57 @@
             background: #1b1b26;
             color: #c8c8d8;
             border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 999px;
+            border-radius: 10px;
             padding: 7px 14px;
             font-size: 0.8rem;
             font-weight: 700;
             cursor: pointer;
             transition: all 0.2s ease;
         }
-        .dhh-filter-btn:hover {
-            border-color: rgba(241, 196, 15, 0.5);
-            color: #ffffff;
-        }
+        .dhh-filter-btn:hover { border-color: rgba(241, 196, 15, 0.5); color: #ffffff; }
         .dhh-filter-btn.active {
             background: linear-gradient(135deg, #f1c40f, #ff8c00);
             color: #09090c;
             border-color: transparent;
             box-shadow: 0 4px 16px rgba(241, 196, 15, 0.28);
         }
-        .dhh-results-meta {
-            font-size: 0.84rem;
-            color: #b4b4c8;
+
+        .dhh-tools-row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .dhh-sort-select {
+            background: #0d0d14;
+            color: #eee;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 10px;
+            padding: 9px 12px;
+            font-size: 0.82rem;
             font-weight: 600;
         }
+        .dhh-fav-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            border: 1px solid rgba(255, 90, 130, 0.35);
+            background: rgba(255, 70, 120, 0.08);
+            color: #ff9db9;
+            border-radius: 10px;
+            padding: 9px 13px;
+            font-size: 0.82rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .dhh-fav-toggle.active {
+            background: rgba(255, 70, 120, 0.22);
+            border-color: #ff6b96;
+            color: #ffffff;
+        }
+        .dhh-results-meta { font-size: 0.84rem; color: #c6a7ff; font-weight: 700; }
         .dhh-empty-state {
             display: none;
             text-align: center;
@@ -547,96 +747,88 @@
             margin-top: 16px;
             background: #181822;
             border-radius: 14px;
-            border: 1px dashed rgba(255, 255, 255, 0.16);
+            border: 1px dashed rgba(198, 167, 255, 0.35);
             color: #c2c2d4;
             font-size: 0.95rem;
         }
 
         .dhh-group-title {
             margin: 28px 0 12px;
-            font-size: 1.05rem;
+            font-size: 0.92rem;
             font-weight: 800;
-            letter-spacing: 1px;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
-            color: #f1c40f;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+            color: #d6baff;
+            border-bottom: 1px solid rgba(198, 167, 255, 0.2);
             padding-bottom: 8px;
         }
 
         .stats-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 20px;
-            margin-top: 24px;
+            gap: 18px;
+            margin-top: 22px;
         }
         .stat-box {
             display: block;
-            background: #191924;
-            padding: 24px;
+            background: rgba(255, 255, 255, 0.025);
+            padding: 22px;
             border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.09);
             text-decoration: none;
             color: inherit;
-            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
             transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
-        .stat-box h3 { margin: 0 0 10px; color: #f1c40f; }
-        .stat-box p { margin: 0; color: #c2c2d0; font-size: 0.95rem; line-height: 1.6; }
+        .stat-box h3 { margin: 0 0 10px; color: #f2bd58; font-size: 1.05rem; }
+        .stat-box p { margin: 0; color: #b5b9c8; font-size: 0.94rem; line-height: 1.65; }
 
-        .stat-box.clickable-mod-box {
-            border-color: rgba(231, 76, 60, 0.48);
+        .stat-box.clickable-mod-box,
+        .stat-box.clickable-ff-box,
+        .stat-box.clickable-dhh-box {
             cursor: pointer;
+            border-color: rgba(255, 255, 255, 0.14);
         }
         .stat-box.clickable-mod-box:hover {
-            transform: translateY(-6px);
-            border-color: #e74c3c;
-            box-shadow: 0 14px 32px rgba(231, 76, 60, 0.28);
-        }
-
-        .stat-box.clickable-ff-box {
-            border-color: rgba(255, 140, 0, 0.52);
-            cursor: pointer;
+            transform: translateY(-5px);
+            border-color: rgba(255, 85, 77, 0.65);
+            box-shadow: 0 14px 30px rgba(255, 85, 77, 0.18);
         }
         .stat-box.clickable-ff-box:hover {
-            transform: translateY(-6px);
-            border-color: #ff8c00;
-            box-shadow: 0 14px 32px rgba(255, 140, 0, 0.28);
-        }
-
-        .stat-box.clickable-dhh-box {
-            border-color: rgba(241, 196, 15, 0.48);
-            cursor: pointer;
+            transform: translateY(-5px);
+            border-color: rgba(255, 157, 53, 0.65);
+            box-shadow: 0 14px 30px rgba(255, 157, 53, 0.18);
         }
         .stat-box.clickable-dhh-box:hover {
-            transform: translateY(-6px);
-            border-color: #f1c40f;
-            box-shadow: 0 14px 32px rgba(241, 196, 15, 0.28);
+            transform: translateY(-5px);
+            border-color: rgba(242, 189, 88, 0.65);
+            box-shadow: 0 14px 30px rgba(242, 189, 88, 0.18);
         }
 
         .click-tag {
             display: inline-block;
             margin-top: 12px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: #ff5242;
-            letter-spacing: 0.6px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #ff766e;
+            letter-spacing: 0.05em;
             text-transform: uppercase;
         }
-        .click-tag.orange { color: #ff9c2a; }
-        .click-tag.gold { color: #f7ca18; }
+        .click-tag.orange, .click-tag.gold { color: #f2bd58; }
 
         /* DHH Track List */
         .track-list {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
             gap: 12px;
             margin-top: 12px;
         }
         .track-item {
-            background: #191924;
-            padding: 14px 16px;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            position: relative;
+            min-height: 66px;
+            background: linear-gradient(135deg, #1b1a27, #14141e);
+            padding: 12px 14px;
+            border-radius: 13px;
+            border: 1px solid rgba(255, 255, 255, 0.09);
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -647,134 +839,97 @@
             transform: translateY(-2px);
             border-color: rgba(241, 196, 15, 0.45);
         }
-        .track-item strong { color: #ffffff; font-size: 0.95rem; }
-        .track-item span { color: #f1c40f; font-size: 0.78rem; font-weight: 700; text-align: right; }
+        .track-item.dhh-selected {
+            border-color: #c6a7ff;
+            box-shadow: 0 0 0 1px rgba(198, 167, 255, 0.24), 0 8px 24px rgba(0, 0, 0, 0.25);
+        }
+        .dhh-track-main {
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer;
+        }
+        .dhh-track-main strong { color: #ffffff; font-size: 0.94rem; overflow-wrap: anywhere; }
+        .dhh-track-main span { color: #a7a5b8; font-size: 0.76rem; font-weight: 700; }
+        .dhh-track-actions {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            flex-shrink: 0;
+        }
+        .dhh-track-actions button,
+        .dhh-track-actions a {
+            width: 31px;
+            height: 31px;
+            display: grid;
+            place-items: center;
+            border-radius: 9px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: #242332;
+            color: #e8e5f0;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+        .dhh-track-actions button.favorited {
+            color: #ff719c;
+            border-color: rgba(255, 113, 156, 0.48);
+        }
+        .dhh-track-actions a:hover,
+        .dhh-track-actions button:hover {
+            border-color: #f1c40f;
+            transform: translateY(-1px);
+        }
 
-        .btn-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+        .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
         .btn {
             display: inline-flex;
-            padding: 12px 22px;
+            align-items: center;
+            padding: 11px 20px;
             border-radius: 999px;
             text-decoration: none;
             font-weight: 700;
+            font-size: 0.9rem;
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
         .btn:hover { transform: translateY(-2px); }
         .btn-primary {
             background: linear-gradient(135deg, #e74c3c, #ff6b5b);
             color: #ffffff;
-            box-shadow: 0 8px 22px rgba(231, 76, 60, 0.35);
+            box-shadow: 0 8px 22px rgba(231, 76, 60, 0.3);
         }
         .btn-secondary {
             background: #1c1c26;
-            color: #f1c40f;
-            border: 1px solid rgba(241, 196, 15, 0.4);
+            color: #f2bd58;
+            border: 1px solid rgba(242, 189, 88, 0.38);
         }
 
         footer {
             text-align: center;
             padding: 32px;
-            background: #060609;
-            color: #777788;
+            background: #06070b;
+            color: #7b8094;
             border-top: 1px solid rgba(255, 255, 255, 0.07);
-            margin-top: 56px;
-            letter-spacing: 1px;
+            margin-top: 64px;
+            font-size: 0.85rem;
+            letter-spacing: 0.08em;
         }
 
-        /* DHH PRIME EXPERIENCE — advanced playlist interface */
-        #dhh-vibes-page .container { max-width: 1120px; }
-        #dhh-vibes-page .dhh-header {
-            min-height: 250px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            position: relative;
-            overflow: hidden;
-            isolation: isolate;
+        @media (max-width: 650px) {
+            .dhh-stat-strip { grid-template-columns: 1fr 1fr 1fr; gap: 7px; }
+            .dhh-stat { padding: 11px 9px; }
+            .dhh-stat strong { font-size: 1.15rem; }
+            .dhh-stat span { font-size: 0.62rem; letter-spacing: 0.06em; }
+            .dhh-now-playing { grid-template-columns: auto 1fr; }
+            .dhh-player-actions { grid-column: 1 / -1; justify-content: flex-start; }
+            .track-item { align-items: flex-start; }
+            .dhh-track-actions { align-self: center; }
         }
-        #dhh-vibes-page .dhh-header::before,
-        #dhh-vibes-page .dhh-header::after {
-            content: "";
-            position: absolute;
-            width: 340px; height: 340px;
-            border: 1px solid rgba(241,196,15,.16);
-            border-radius: 50%;
-            z-index: -1;
-            animation: dhhOrbit 18s linear infinite;
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
         }
-        #dhh-vibes-page .dhh-header::after {
-            width: 440px; height: 440px;
-            border-color: rgba(155,89,182,.16);
-            animation-direction: reverse;
-            animation-duration: 26s;
-        }
-        @keyframes dhhOrbit { to { transform: rotate(360deg); } }
-        #dhh-vibes-page .dhh-header h1 {
-            font-size: clamp(2.1rem, 6vw, 4.5rem);
-            letter-spacing: .035em;
-            background: linear-gradient(100deg,#fff 10%,#f7ca18 48%,#d8a5ff 90%);
-            -webkit-background-clip: text; background-clip: text;
-            color: transparent;
-            text-shadow: none;
-        }
-        #dhh-vibes-page .dhh-card {
-            padding: clamp(18px,3vw,38px);
-            border: 1px solid rgba(241,196,15,.2);
-            border-left: 3px solid #f1c40f;
-            background: linear-gradient(145deg,rgba(25,22,35,.97),rgba(12,12,19,.97));
-        }
-        .dhh-intro-row { display:flex; align-items:flex-end; justify-content:space-between; gap:18px; flex-wrap:wrap; }
-        .dhh-eyebrow { color:#c6a7ff; font-size:.72rem; letter-spacing:.2em; font-weight:900; text-transform:uppercase; }
-        .dhh-intro-row h2 { margin:7px 0 8px; font-size:clamp(1.5rem,3vw,2.2rem); }
-        .dhh-live-pill { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid rgba(66,220,155,.3); border-radius:999px; color:#8cf0c0; font-size:.76rem; font-weight:800; letter-spacing:.08em; }
-        .dhh-live-pill::before { content:""; width:7px;height:7px;border-radius:50%;background:#48d597;box-shadow:0 0 12px #48d597; }
-        .dhh-stat-strip { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:22px 0; }
-        .dhh-stat { padding:15px 17px; border-radius:15px; background:linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.018)); border:1px solid rgba(255,255,255,.09); }
-        .dhh-stat strong { display:block; color:#f7ca18; font-size:1.5rem; }
-        .dhh-stat span { color:#aaaabd; font-size:.76rem; text-transform:uppercase; letter-spacing:.12em; }
-        .dhh-now-playing { display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:16px; padding:18px; margin:20px 0; border-radius:18px; background:radial-gradient(circle at 10% 20%,rgba(155,89,182,.22),transparent 50%),linear-gradient(110deg,#1d1928,#12121c); border:1px solid rgba(190,150,255,.24); }
-        .dhh-artwork { width:66px;height:66px;border-radius:15px;display:grid;place-items:center;font-size:1.8rem;background:linear-gradient(135deg,#6b35a3,#e74c3c 65%,#f1c40f);box-shadow:0 8px 25px rgba(0,0,0,.4); }
-        .dhh-now-playing small { color:#b6a0d8; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
-        .dhh-now-playing strong { display:block; color:#fff; font-size:1.1rem; margin:4px 0; }
-        .dhh-now-playing span { color:#aaaabd; font-size:.85rem; }
-        .dhh-player-actions { display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
-        .dhh-action-btn { border:1px solid rgba(255,255,255,.14); background:#242132; color:#f5f1ff; border-radius:999px; padding:9px 13px; font-weight:800; cursor:pointer; transition:.2s ease; }
-        .dhh-action-btn:hover { border-color:#f1c40f; transform:translateY(-2px); }
-        .dhh-action-btn.primary { background:linear-gradient(135deg,#f1c40f,#ff9d35); color:#17120a; border:0; }
-        .dhh-controls { background:rgba(8,8,14,.72); border-color:rgba(190,150,255,.18); }
-        .dhh-search-input { border-radius:13px; min-height:44px; }
-        .dhh-filter-btn { border-radius:10px; }
-        .dhh-tools-row { display:flex; gap:9px; flex-wrap:wrap; align-items:center; justify-content:space-between; }
-        .dhh-sort-select { background:#0d0d14;color:#eee;border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:9px 12px; }
-        .dhh-fav-toggle { display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,90,130,.35);background:rgba(255,70,120,.08);color:#ff9db9;border-radius:10px;padding:9px 12px;font-weight:800;cursor:pointer; }
-        .dhh-fav-toggle.active { background:rgba(255,70,120,.2);border-color:#ff6b96; }
-        .track-item { position:relative; min-height:64px; padding:12px 13px; background:linear-gradient(135deg,#1b1a27,#14141e); }
-        .track-item.dhh-selected { border-color:#c6a7ff; box-shadow:0 0 0 1px rgba(198,167,255,.22),0 8px 24px rgba(0,0,0,.25); }
-        .dhh-track-main { min-width:0; display:flex; flex-direction:column; gap:4px; }
-        .dhh-track-main strong { overflow-wrap:anywhere; }
-        .dhh-track-main span { color:#a7a5b8; font-size:.76rem; }
-        .dhh-track-actions { display:flex; align-items:center; gap:7px; flex-shrink:0; }
-        .dhh-track-actions button,.dhh-track-actions a { width:31px;height:31px;display:grid;place-items:center;border-radius:9px;border:1px solid rgba(255,255,255,.1);background:#242332;color:#e8e5f0;text-decoration:none;cursor:pointer;font-size:.9rem; }
-        .dhh-track-actions button.favorited { color:#ff719c;border-color:rgba(255,113,156,.45); }
-        .dhh-track-actions a:hover,.dhh-track-actions button:hover { border-color:#f1c40f; }
-        .dhh-group-title { color:#d6baff; border-color:rgba(198,167,255,.2); }
-        .dhh-results-meta { color:#c6a7ff; }
-        .dhh-empty-state { border-color:rgba(198,167,255,.35); }
-        @media(max-width:650px) {
-            .dhh-stat-strip { grid-template-columns:1fr 1fr 1fr; gap:7px; }
-            .dhh-stat { padding:11px 9px; }
-            .dhh-stat strong { font-size:1.15rem; }
-            .dhh-stat span { font-size:.62rem; letter-spacing:.06em; }
-            .dhh-now-playing { grid-template-columns:auto 1fr; }
-            .dhh-player-actions { grid-column:1/-1; justify-content:flex-start; }
-            .track-item { align-items:flex-start; }
-            .dhh-track-actions { align-self:center; }
-        }
-        @media(prefers-reduced-motion:reduce) {
-            #dhh-vibes-page *, #dhh-vibes-page *::before, #dhh-vibes-page *::after { animation-duration:.01ms!important; transition-duration:.01ms!important; }
-        }
-
     </style>
 </head>
 <body>
@@ -782,7 +937,7 @@
     <div id="scrollProgress"></div>
 
     <div id="main-page">
-        <header>
+        <header data-random-header="true" data-accent="231, 76, 60">
             <div class="header-badge">Official Digital Hub</div>
             <h1>Welcome to SHIVANSH PRIME <span class="knife-emoji">🔪</span> website</h1>
             <p class="subtitle">Web builds, game modding experiments, and next-gen tech projects.</p>
@@ -853,7 +1008,7 @@
 
     <!-- MORE INFO PAGE -->
     <div id="more-info-page">
-        <header class="more-info-header">
+        <header class="more-info-header" data-random-header="true" data-accent="241, 196, 15">
             <div class="header-badge">Prime Archive &amp; Details</div>
             <h1>SHIVANSH PRIME — MORE INFO ⚡</h1>
             <p>Deep dive into skills, projects, and updates</p>
@@ -910,7 +1065,7 @@
 
     <!-- GAME MODDING PAGE -->
     <div id="game-modding-page">
-        <header class="modding-header">
+        <header class="modding-header" data-random-header="true" data-accent="231, 76, 60">
             <div class="header-badge">Modding Lab &amp; Logs</div>
             <h1>GAME MODDING ARCHIVE 🕹️</h1>
             <p>Favorite games, custom tweaks, game data experiments, and behind-the-scenes builds</p>
@@ -976,7 +1131,7 @@
 
     <!-- FREE FIRE PAGE -->
     <div id="free-fire-page">
-        <header class="ff-header">
+        <header class="ff-header" data-random-header="true" data-accent="255, 140, 0">
             <div class="header-badge">Battle Royale Showcase</div>
             <h1>FREE FIRE HUB</h1>
             <p>Competitive matches, custom configurations, and featured gameplay highlights</p>
@@ -1009,9 +1164,31 @@
                         <strong>IGN: SHIVANSH | Free Fire MAX</strong>
                         <div class="ff-profile-badges">
                             <span class="ff-badge-pill">Lv. 48</span>
-                            <span class="ff-badge-pill">UID: 9433750239</span>
+                            <span class="ff-badge-pill" id="ffUidBadge">UID: 9433750239</span>
+                            <button type="button" id="ffCopyUidBtn" class="ff-copy-uid-btn" data-copy-text="9433750239" data-default-label="Copy UID" aria-label="Copy Free Fire UID 9433750239">Copy UID</button>
                             <span class="ff-badge-pill">Heroic Emblem</span>
                             <label for="ffFileInput" class="ff-change-photo-label">Change Image</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CUSTOM HUD & HUD CODE SHOWCASE -->
+                <div class="dhh-group-title">🎮 Custom HUD Layout &amp; Share Code</div>
+                <div class="ff-profile-showcase">
+                    <div class="ff-profile-frame">
+                        <img id="ffHudImg" src="freefire-hud.jpg" alt="Shivansh Custom Free Fire HUD Layout" onerror="this.style.display='none'; document.getElementById('ffHudFallbackBox').style.display='block';">
+                        <div id="ffHudFallbackBox" class="ff-upload-fallback">
+                            <p>Select your Custom HUD screenshot using the button below, or save it as <strong>freefire-hud.jpg</strong> in the same folder as this page:</p>
+                            <label for="ffHudFileInput" class="ff-upload-btn">Select HUD Screenshot</label>
+                        </div>
+                    </div>
+                    <input type="file" id="ffHudFileInput" accept="image/*" style="display:none;">
+                    <div class="ff-profile-meta">
+                        <strong>Custom Control HUD | Preset 1</strong>
+                        <div class="ff-profile-badges">
+                            <span class="ff-badge-pill ff-hud-code-pill">#FFHUDT6O3jB4mC4BPo7eO</span>
+                            <button type="button" id="ffCopyHudBtn" class="ff-copy-uid-btn" data-copy-text="#FFHUDT6O3jB4mC4BPo7eO" data-default-label="Copy HUD Code" aria-label="Copy Custom HUD Code #FFHUDT6O3jB4mC4BPo7eO">Copy HUD Code</button>
+                            <label for="ffHudFileInput" class="ff-change-photo-label">Change HUD Image</label>
                         </div>
                     </div>
                 </div>
@@ -1057,31 +1234,45 @@
             <div class="dhh-card">
                 <div class="dhh-intro-row">
                     <div>
-                        <div class="dhh-eyebrow">SHIVANSH PRIME • SOUND CULTURE</div>
+                        <div class="dhh-eyebrow">Prime Audio Archive</div>
                         <h2>KR$NA &amp; Emiway Bantai Rotation</h2>
-                        <p>Desi Hip-Hop picks, album cuts and repeat-worthy tracks — all in one curated corner.</p>
                     </div>
-                    <span class="dhh-live-pill">YOUR DHH HUB</span>
+                    <div class="dhh-live-pill">Rotation Active</div>
                 </div>
 
-                <div class="dhh-stat-strip" aria-label="Playlist overview">
-                    <div class="dhh-stat"><strong id="dhhTrackTotal">—</strong><span>Tracks listed</span></div>
-                    <div class="dhh-stat"><strong id="dhhFavoriteTotal">0</strong><span>Your favourites</span></div>
-                    <div class="dhh-stat"><strong>03</strong><span>Featured artists</span></div>
+                <p>
+                    Nothing boosts focus during web development and game modding like high-energy <span class="highlight-gold">Desi Hip-Hop (DHH)</span> beats and sharp lyricism. Search, filter, favorite, or launch any track on YouTube below:
+                </p>
+
+                <div class="dhh-stat-strip">
+                    <div class="dhh-stat">
+                        <strong id="dhhTotalCount">0</strong>
+                        <span>Total Tracks</span>
+                    </div>
+                    <div class="dhh-stat">
+                        <strong>2</strong>
+                        <span>Core Artists</span>
+                    </div>
+                    <div class="dhh-stat">
+                        <strong id="dhhFavCount">0</strong>
+                        <span>Favorites Saved</span>
+                    </div>
                 </div>
 
-                <section class="dhh-now-playing" aria-live="polite" aria-label="Selected track">
-                    <div class="dhh-artwork" aria-hidden="true">♫</div>
+                <div class="dhh-now-playing" aria-live="polite">
+                    <div class="dhh-artwork">🎧</div>
                     <div>
-                        <small>NOW IN THE SPOTLIGHT</small>
-                        <strong id="dhhNowTitle">Choose a track to start your rotation</strong>
-                        <span id="dhhNowArtist">Your playlist, your picks.</span>
+                        <small>Selected Track</small>
+                        <strong id="dhhNowTitle">No Cap</strong>
+                        <span id="dhhNowMeta">KR$NA • Iconic Singles &amp; Collabs</span>
                     </div>
                     <div class="dhh-player-actions">
-                        <button type="button" class="dhh-action-btn" id="dhhShuffleBtn">⤨ Shuffle pick</button>
-                        <a class="dhh-action-btn primary" id="dhhOpenNow" href="https://www.youtube.com/@NotShivanshPrime" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+                        <button type="button" id="dhhPrevBtn" class="dhh-action-btn">Prev</button>
+                        <button type="button" id="dhhNextBtn" class="dhh-action-btn">Next</button>
+                        <button type="button" id="dhhShuffleBtn" class="dhh-action-btn">Random</button>
+                        <a id="dhhNowYtLink" href="https://www.youtube.com/results?search_query=No+Cap+KR%24NA" target="_blank" rel="noopener noreferrer" class="dhh-action-btn primary">YouTube ↗</a>
                     </div>
-                </section>
+                </div>
 
                 <div class="dhh-controls">
                     <div class="dhh-search-row">
@@ -1092,19 +1283,17 @@
                         <button type="button" class="dhh-filter-btn active" data-filter="all">All Tracks</button>
                         <button type="button" class="dhh-filter-btn" data-filter="krsna">KR$NA</button>
                         <button type="button" class="dhh-filter-btn" data-filter="emiway">Emiway Bantai</button>
-                        <button type="button" class="dhh-filter-btn" data-filter="raftaar">Raftaar</button>
                         <button type="button" class="dhh-filter-btn" data-filter="singles">Singles &amp; Collabs</button>
                         <button type="button" class="dhh-filter-btn" data-filter="albums">Albums &amp; EPs</button>
                     </div>
                     <div class="dhh-tools-row">
                         <div id="dhhResultsMeta" class="dhh-results-meta">Showing all tracks</div>
-                        <div class="dhh-tools-row">
-                            <button type="button" class="dhh-fav-toggle" id="dhhFavToggle" aria-pressed="false">♡ Favourites only</button>
-                            <label class="dhh-eyebrow" for="dhhSortSelect">SORT</label>
+                        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+                            <button type="button" id="dhhFavOnlyBtn" class="dhh-fav-toggle" aria-pressed="false">♥ Favorites Only</button>
                             <select id="dhhSortSelect" class="dhh-sort-select" aria-label="Sort tracks">
-                                <option value="default">Original order</option>
-                                <option value="az">A – Z</option>
-                                <option value="za">Z – A</option>
+                                <option value="default">Sort: Default Order</option>
+                                <option value="az">Sort: A → Z</option>
+                                <option value="za">Sort: Z → A</option>
                             </select>
                         </div>
                     </div>
@@ -1218,36 +1407,6 @@
                     </div>
                 </div>
 
-
-                <div class="dhh-section" data-artist="raftaar" data-era="singles">
-                    <div class="dhh-group-title">⚡ Raftaar — Signature Singles &amp; Collaborations</div>
-                    <div class="track-list">
-                        <div class="track-item"><strong>Swag Mera Desi</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>Baby Marvake Maanegi</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>Sheikh Chilli</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>Dhaakad</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>MAIN WAHI HOON</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>All Black</strong><span>Raftaar × Sukhe</span></div>
-                        <div class="track-item"><strong>Ghana Kasoota</strong><span>Raftaar × Surbhi Jyoti</span></div>
-                        <div class="track-item"><strong>Mantoiyat</strong><span>Raftaar × Deep Kalsi</span></div>
-                        <div class="track-item"><strong>Black Sheep</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>Never Back Down</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>Ice</strong><span>Raftaar</span></div>
-                        <div class="track-item"><strong>Feeling You</strong><span>Raftaar × Harjas</span></div>
-                    </div>
-                </div>
-
-                <div class="dhh-section" data-artist="raftaar" data-era="albums">
-                    <div class="dhh-group-title">💿 Raftaar — Hard Drive Vol. 1 &amp; Album Picks</div>
-                    <div class="track-list">
-                        <div class="track-item"><strong>Hard Drive</strong><span>Hard Drive Vol. 1</span></div>
-                        <div class="track-item"><strong>Ghana Kasoota</strong><span>Hard Drive Vol. 1</span></div>
-                        <div class="track-item"><strong>Woh Raat</strong><span>Hard Drive Vol. 1</span></div>
-                        <div class="track-item"><strong>Qatal</strong><span>Hard Drive Vol. 1</span></div>
-                        <div class="track-item"><strong>Jashan-E-Hip-Hop</strong><span>Raftaar</span></div>
-                    </div>
-                </div>
-
                 <div id="dhhEmptyState" class="dhh-empty-state">
                     No matching tracks found. Try another keyword or click <strong>Reset</strong>.
                 </div>
@@ -1262,7 +1421,7 @@
 
     <!-- FULLSCREEN IMAGE LIGHTBOX -->
     <div id="ffLightbox" onclick="closeLightbox()">
-        <img id="ffLightboxImg" src="" alt="Full Free Fire Profile">
+        <img id="ffLightboxImg" src="" alt="Full Free Fire Screenshot">
     </div>
 
     <footer>
@@ -1271,42 +1430,116 @@
 
     <script>
         (function () {
-            const fileInput = document.getElementById('ffFileInput');
-            const imgEl = document.getElementById('ffProfileImg');
-            const fallbackBox = document.getElementById('ffFallbackBox');
             const progressBar = document.getElementById('scrollProgress');
             const lightbox = document.getElementById('ffLightbox');
             const lightboxImg = document.getElementById('ffLightboxImg');
 
-            const savedImg = localStorage.getItem('shivansh_ff_profile_img');
-            if (savedImg) {
-                imgEl.src = savedImg;
-                imgEl.style.display = 'block';
-                fallbackBox.style.display = 'none';
+            /* Random wallpapers on all headers EXCEPT .dhh-header */
+            const randomHeaders = document.querySelectorAll('header[data-random-header="true"]');
+            function applyRandomWallpapers() {
+                randomHeaders.forEach(function (hdr, idx) {
+                    const accent = hdr.getAttribute('data-accent') || '231, 76, 60';
+                    const seed = Math.floor(Math.random() * 9000) + 100 + idx * 37;
+                    hdr.style.backgroundImage =
+                        'radial-gradient(circle at 50% 18%, rgba(' + accent + ', 0.34), transparent 62%), ' +
+                        'linear-gradient(to bottom, rgba(7, 8, 13, 0.36), rgba(7, 8, 13, 0.97)), ' +
+                        'url("https://picsum.photos/1600/900?random=' + seed + '")';
+                });
+            }
+            applyRandomWallpapers();
+
+            window.addEventListener('hashchange', function () {
+                applyRandomWallpapers();
+                updateProgress();
+            });
+
+            /* Copy Buttons (UID + Custom HUD Code) */
+            document.querySelectorAll('.ff-copy-uid-btn').forEach(function (btn) {
+                let copyResetTimer = null;
+                btn.addEventListener('click', function () {
+                    const textToCopy = btn.getAttribute('data-copy-text') || '';
+                    const defaultLabel = btn.getAttribute('data-default-label') || 'Copy';
+
+                    function showCopiedState() {
+                        btn.textContent = 'Copied!';
+                        btn.classList.add('copied');
+                        if (copyResetTimer) clearTimeout(copyResetTimer);
+                        copyResetTimer = setTimeout(function () {
+                            btn.textContent = defaultLabel;
+                            btn.classList.remove('copied');
+                        }, 1800);
+                    }
+
+                    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+                        navigator.clipboard.writeText(textToCopy).then(showCopiedState).catch(function () {
+                            fallbackCopyText(textToCopy);
+                            showCopiedState();
+                        });
+                    } else {
+                        fallbackCopyText(textToCopy);
+                        showCopiedState();
+                    }
+                });
+            });
+
+            function fallbackCopyText(text) {
+                const tempInput = document.createElement('textarea');
+                tempInput.value = text;
+                tempInput.setAttribute('readonly', '');
+                tempInput.style.position = 'fixed';
+                tempInput.style.opacity = '0';
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand('copy');
+                } catch (err) {
+                }
+                document.body.removeChild(tempInput);
             }
 
-            fileInput.addEventListener('change', function (e) {
-                const file = e.target.files && e.target.files[0];
-                if (!file) return;
-                const reader = new FileReader();
-                reader.onload = function (event) {
-                    const dataUrl = event.target.result;
-                    imgEl.src = dataUrl;
-                    imgEl.style.display = 'block';
-                    fallbackBox.style.display = 'none';
-                    try {
-                        localStorage.setItem('shivansh_ff_profile_img', dataUrl);
-                    } catch (err) {
-                    }
-                };
-                reader.readAsDataURL(file);
-            });
+            /* Image Showcase Helper (Profile + Custom HUD) + Lightbox */
+            function setupImageShowcase(inputId, imgId, fallbackId, storageKey) {
+                const inputEl = document.getElementById(inputId);
+                const imgEl = document.getElementById(imgId);
+                const fallbackBox = document.getElementById(fallbackId);
+                if (!inputEl || !imgEl || !fallbackBox) return;
 
-            imgEl.addEventListener('click', function () {
-                if (!imgEl.src || imgEl.style.display === 'none') return;
-                lightboxImg.src = imgEl.src;
-                lightbox.classList.add('open');
-            });
+                try {
+                    const saved = localStorage.getItem(storageKey);
+                    if (saved) {
+                        imgEl.src = saved;
+                        imgEl.style.display = 'block';
+                        fallbackBox.style.display = 'none';
+                    }
+                } catch (err) {
+                }
+
+                inputEl.addEventListener('change', function (e) {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) return;
+                    const reader = new FileReader();
+                    reader.onload = function (event) {
+                        const dataUrl = event.target.result;
+                        imgEl.src = dataUrl;
+                        imgEl.style.display = 'block';
+                        fallbackBox.style.display = 'none';
+                        try {
+                            localStorage.setItem(storageKey, dataUrl);
+                        } catch (err) {
+                        }
+                    };
+                    reader.readAsDataURL(file);
+                });
+
+                imgEl.addEventListener('click', function () {
+                    if (!imgEl.src || imgEl.style.display === 'none') return;
+                    lightboxImg.src = imgEl.src;
+                    lightbox.classList.add('open');
+                });
+            }
+
+            setupImageShowcase('ffFileInput', 'ffProfileImg', 'ffFallbackBox', 'shivansh_ff_profile_img');
+            setupImageShowcase('ffHudFileInput', 'ffHudImg', 'ffHudFallbackBox', 'shivansh_ff_hud_img');
 
             window.closeLightbox = function () {
                 lightbox.classList.remove('open');
@@ -1316,25 +1549,187 @@
                 if (e.key === 'Escape') closeLightbox();
             });
 
-            // Live Search & Artist/Era Filter for DHH Page
+            /* DHH Prime Experience: Search, Filter, Sort, Favorites & Deck */
             const searchInput = document.getElementById('dhhSearchInput');
             const resetBtn = document.getElementById('dhhResetBtn');
             const filterBtns = document.querySelectorAll('.dhh-filter-btn');
             const dhhSections = document.querySelectorAll('.dhh-section');
             const resultsMeta = document.getElementById('dhhResultsMeta');
             const emptyState = document.getElementById('dhhEmptyState');
+            const favOnlyBtn = document.getElementById('dhhFavOnlyBtn');
+            const sortSelect = document.getElementById('dhhSortSelect');
+            const totalCountEl = document.getElementById('dhhTotalCount');
+            const favCountEl = document.getElementById('dhhFavCount');
+            const nowTitleEl = document.getElementById('dhhNowTitle');
+            const nowMetaEl = document.getElementById('dhhNowMeta');
+            const nowYtLinkEl = document.getElementById('dhhNowYtLink');
+            const prevBtn = document.getElementById('dhhPrevBtn');
+            const nextBtn = document.getElementById('dhhNextBtn');
+            const shuffleBtn = document.getElementById('dhhShuffleBtn');
+
             let activeFilter = 'all';
+            let favOnly = false;
+            let favorites = new Set();
+
+            try {
+                const rawFavs = JSON.parse(localStorage.getItem('shivansh_dhh_favs') || '[]');
+                if (Array.isArray(rawFavs)) {
+                    favorites = new Set(rawFavs);
+                }
+            } catch (err) {
+            }
+
+            const allItems = [];
+            dhhSections.forEach(function (section, secIdx) {
+                const groupTitleEl = section.querySelector('.dhh-group-title');
+                const groupLabel = groupTitleEl ? groupTitleEl.textContent.replace(/^[^\w$]+/, '').trim() : 'DHH Track';
+                const listContainer = section.querySelector('.track-list');
+                const items = section.querySelectorAll('.track-item');
+
+                items.forEach(function (item, itemIdx) {
+                    const titleEl = item.querySelector('strong');
+                    const metaEl = item.querySelector('span');
+                    const title = titleEl ? titleEl.textContent.trim() : 'Track';
+                    const sub = metaEl ? metaEl.textContent.trim() : '';
+                    const key = title + '||' + sub + '||' + groupLabel;
+
+                    item.dataset.key = key;
+                    item.dataset.title = title;
+                    item.dataset.sub = sub;
+                    item.dataset.group = groupLabel;
+                    item.dataset.order = String(secIdx * 100 + itemIdx);
+
+                    const mainWrap = document.createElement('div');
+                    mainWrap.className = 'dhh-track-main';
+                    if (titleEl) mainWrap.appendChild(titleEl);
+                    if (metaEl) mainWrap.appendChild(metaEl);
+
+                    const actionsWrap = document.createElement('div');
+                    actionsWrap.className = 'dhh-track-actions';
+
+                    const favBtn = document.createElement('button');
+                    favBtn.type = 'button';
+                    favBtn.className = 'dhh-fav-btn';
+                    favBtn.title = 'Save to Favorites';
+                    favBtn.setAttribute('aria-label', 'Favorite ' + title);
+
+                    const ytLink = document.createElement('a');
+                    ytLink.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(title + ' ' + sub);
+                    ytLink.target = '_blank';
+                    ytLink.rel = 'noopener noreferrer';
+                    ytLink.title = 'Search on YouTube';
+                    ytLink.setAttribute('aria-label', 'Search ' + title + ' on YouTube');
+                    ytLink.textContent = '▶';
+
+                    actionsWrap.appendChild(favBtn);
+                    actionsWrap.appendChild(ytLink);
+
+                    item.innerHTML = '';
+                    item.appendChild(mainWrap);
+                    item.appendChild(actionsWrap);
+
+                    const record = {
+                        el: item,
+                        listContainer: listContainer,
+                        favBtn: favBtn,
+                        key: key,
+                        title: title,
+                        sub: sub,
+                        group: groupLabel,
+                        order: Number(item.dataset.order)
+                    };
+
+                    function syncFavUi() {
+                        const isFav = favorites.has(key);
+                        favBtn.textContent = isFav ? '♥' : '♡';
+                        favBtn.classList.toggle('favorited', isFav);
+                    }
+                    syncFavUi();
+
+                    favBtn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        if (favorites.has(key)) {
+                            favorites.delete(key);
+                        } else {
+                            favorites.add(key);
+                        }
+                        try {
+                            localStorage.setItem('shivansh_dhh_favs', JSON.stringify(Array.from(favorites)));
+                        } catch (err) {
+                        }
+                        syncFavUi();
+                        updateFavCounter();
+                        if (favOnly) applyDhhFilters();
+                    });
+
+                    mainWrap.addEventListener('click', function () {
+                        selectTrack(record);
+                    });
+
+                    allItems.push(record);
+                });
+            });
+
+            if (totalCountEl) {
+                totalCountEl.textContent = String(allItems.length);
+            }
+
+            function updateFavCounter() {
+                if (favCountEl) {
+                    favCountEl.textContent = String(favorites.size);
+                }
+            }
+            updateFavCounter();
+
+            let currentSelectedIndex = 0;
+
+            function selectTrack(record) {
+                if (!record) return;
+                const idx = allItems.indexOf(record);
+                if (idx !== -1) currentSelectedIndex = idx;
+
+                allItems.forEach(function (rec) {
+                    rec.el.classList.toggle('dhh-selected', rec === record);
+                });
+
+                if (nowTitleEl) nowTitleEl.textContent = record.title;
+                if (nowMetaEl) nowMetaEl.textContent = (record.sub ? record.sub + ' • ' : '') + record.group;
+                if (nowYtLinkEl) {
+                    nowYtLinkEl.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(record.title + ' ' + record.sub);
+                }
+            }
+
+            function getVisibleRecords() {
+                return allItems.filter(function (rec) {
+                    return rec.el.style.display !== 'none';
+                });
+            }
+
+            function applySorting() {
+                const mode = sortSelect ? sortSelect.value : 'default';
+                dhhSections.forEach(function (section) {
+                    const listContainer = section.querySelector('.track-list');
+                    if (!listContainer) return;
+                    const secRecords = allItems.filter(function (r) { return r.listContainer === listContainer; });
+                    secRecords.sort(function (a, b) {
+                        if (mode === 'az') return a.title.localeCompare(b.title);
+                        if (mode === 'za') return b.title.localeCompare(a.title);
+                        return a.order - b.order;
+                    });
+                    secRecords.forEach(function (r) { listContainer.appendChild(r.el); });
+                });
+            }
 
             function applyDhhFilters() {
+                applySorting();
                 const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
                 let visibleCount = 0;
-                let totalCount = 0;
 
                 dhhSections.forEach(function (section) {
                     const artist = section.getAttribute('data-artist') || '';
                     const era = section.getAttribute('data-era') || '';
-                    const sectionTitleEl = section.querySelector('.dhh-group-title');
-                    const groupTitleText = sectionTitleEl ? sectionTitleEl.textContent.toLowerCase() : '';
+                    const groupTitleEl = section.querySelector('.dhh-group-title');
+                    const groupTitleText = groupTitleEl ? groupTitleEl.textContent.toLowerCase() : '';
                     const items = section.querySelectorAll('.track-item');
 
                     const filterMatches =
@@ -1345,17 +1740,14 @@
                     let visibleInSection = 0;
 
                     items.forEach(function (item) {
-                        totalCount += 1;
-                        const titleEl = item.querySelector('strong');
-                        const metaEl = item.querySelector('span');
-                        const itemText = (
-                            (titleEl ? titleEl.textContent : '') + ' ' +
-                            (metaEl ? metaEl.textContent : '') + ' ' +
-                            groupTitleText
-                        ).toLowerCase();
+                        const title = (item.dataset.title || '').toLowerCase();
+                        const sub = (item.dataset.sub || '').toLowerCase();
+                        const key = item.dataset.key || '';
+                        const itemText = title + ' ' + sub + ' ' + groupTitleText;
 
                         const searchMatches = !query || itemText.indexOf(query) !== -1;
-                        const showItem = filterMatches && searchMatches;
+                        const favMatches = !favOnly || favorites.has(key);
+                        const showItem = filterMatches && searchMatches && favMatches;
 
                         item.style.display = showItem ? 'flex' : 'none';
                         if (showItem) {
@@ -1368,15 +1760,58 @@
                 });
 
                 if (resultsMeta) {
-                    resultsMeta.textContent = 'Showing ' + visibleCount + ' of ' + totalCount + ' tracks';
+                    resultsMeta.textContent = 'Showing ' + visibleCount + ' of ' + allItems.length + ' tracks';
                 }
                 if (emptyState) {
                     emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
                 }
             }
 
+            if (prevBtn) {
+                prevBtn.addEventListener('click', function () {
+                    const vis = getVisibleRecords();
+                    if (!vis.length) return;
+                    const curPos = vis.indexOf(allItems[currentSelectedIndex]);
+                    const nextPos = curPos > 0 ? curPos - 1 : vis.length - 1;
+                    selectTrack(vis[nextPos]);
+                });
+            }
+
+            if (nextBtn) {
+                nextBtn.addEventListener('click', function () {
+                    const vis = getVisibleRecords();
+                    if (!vis.length) return;
+                    const curPos = vis.indexOf(allItems[currentSelectedIndex]);
+                    const nextPos = curPos >= 0 && curPos < vis.length - 1 ? curPos + 1 : 0;
+                    selectTrack(vis[nextPos]);
+                });
+            }
+
+            if (shuffleBtn) {
+                shuffleBtn.addEventListener('click', function () {
+                    const vis = getVisibleRecords();
+                    if (!vis.length) return;
+                    const randIdx = Math.floor(Math.random() * vis.length);
+                    selectTrack(vis[randIdx]);
+                });
+            }
+
             if (searchInput) {
                 searchInput.addEventListener('input', applyDhhFilters);
+            }
+
+            if (favOnlyBtn) {
+                favOnlyBtn.addEventListener('click', function () {
+                    favOnly = !favOnly;
+                    favOnlyBtn.classList.toggle('active', favOnly);
+                    favOnlyBtn.setAttribute('aria-pressed', favOnly ? 'true' : 'false');
+                    favOnlyBtn.textContent = favOnly ? '♥ Showing Favorites' : '♥ Favorites Only';
+                    applyDhhFilters();
+                });
+            }
+
+            if (sortSelect) {
+                sortSelect.addEventListener('change', applyDhhFilters);
             }
 
             filterBtns.forEach(function (btn) {
@@ -1391,13 +1826,14 @@
             if (resetBtn) {
                 resetBtn.addEventListener('click', function () {
                     if (searchInput) searchInput.value = '';
-                    activeFilter = 'all';
-                    favoritesOnly = false;
-                    if (favoriteToggle) {
-                        favoriteToggle.classList.remove('active');
-                        favoriteToggle.setAttribute('aria-pressed', 'false');
-                        favoriteToggle.textContent = '♡ Favourites only';
+                    if (sortSelect) sortSelect.value = 'default';
+                    favOnly = false;
+                    if (favOnlyBtn) {
+                        favOnlyBtn.classList.remove('active');
+                        favOnlyBtn.setAttribute('aria-pressed', 'false');
+                        favOnlyBtn.textContent = '♥ Favorites Only';
                     }
+                    activeFilter = 'all';
                     filterBtns.forEach(function (b) {
                         b.classList.toggle('active', b.getAttribute('data-filter') === 'all');
                     });
@@ -1406,164 +1842,9 @@
             }
 
             applyDhhFilters();
-
-            // DHH PRIME: favourites, track selection, shuffle and sorting.
-            const dhhTrackItems = Array.from(document.querySelectorAll('#dhh-vibes-page .track-item'));
-            const favoriteKey = 'shivansh_prime_dhh_favorites_v1';
-            let favorites = [];
-            try { favorites = JSON.parse(localStorage.getItem(favoriteKey) || '[]'); } catch (err) { favorites = []; }
-            const favoriteSet = new Set(favorites);
-            const favoriteToggle = document.getElementById('dhhFavToggle');
-            const favoriteTotal = document.getElementById('dhhFavoriteTotal');
-            const trackTotal = document.getElementById('dhhTrackTotal');
-            const sortSelect = document.getElementById('dhhSortSelect');
-            const shuffleBtn = document.getElementById('dhhShuffleBtn');
-            const nowTitle = document.getElementById('dhhNowTitle');
-            const nowArtist = document.getElementById('dhhNowArtist');
-            const openNow = document.getElementById('dhhOpenNow');
-            let favoritesOnly = false;
-            const originalPositions = new Map();
-
-            function trackKey(item) {
-                return (item.querySelector('strong')?.textContent || '').trim() + '|' +
-                       (item.querySelector('span')?.textContent || '').trim();
+            if (allItems.length > 0) {
+                selectTrack(allItems[0]);
             }
-            function saveFavorites() {
-                try { localStorage.setItem(favoriteKey, JSON.stringify(Array.from(favoriteSet))); } catch (err) {}
-                if (favoriteTotal) favoriteTotal.textContent = favoriteSet.size;
-            }
-            function selectTrack(item) {
-                if (!item) return;
-                dhhTrackItems.forEach(el => el.classList.toggle('dhh-selected', el === item));
-                const title = item.querySelector('strong')?.textContent?.trim() || 'Selected track';
-                const artist = item.querySelector('span')?.textContent?.trim() || 'Desi Hip-Hop';
-                if (nowTitle) nowTitle.textContent = title;
-                if (nowArtist) nowArtist.textContent = artist;
-                if (openNow) openNow.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(title + ' ' + artist);
-            }
-            function refreshFavoriteButtons() {
-                dhhTrackItems.forEach(item => {
-                    const key = trackKey(item);
-                    const button = item.querySelector('.dhh-favorite-btn');
-                    if (button) {
-                        const active = favoriteSet.has(key);
-                        button.classList.toggle('favorited', active);
-                        button.textContent = active ? '♥' : '♡';
-                        button.setAttribute('aria-label', active ? 'Remove from favourites' : 'Add to favourites');
-                    }
-                });
-                saveFavorites();
-            }
-
-            dhhTrackItems.forEach((item, index) => {
-                originalPositions.set(item, index);
-                const titleEl = item.querySelector('strong');
-                const artistEl = item.querySelector('span');
-                if (!titleEl || !artistEl) return;
-                const title = titleEl.textContent.trim();
-                const artist = artistEl.textContent.trim();
-                const main = document.createElement('div');
-                main.className = 'dhh-track-main';
-                titleEl.parentNode.insertBefore(main, titleEl);
-                main.appendChild(titleEl);
-                main.appendChild(artistEl);
-
-                const actions = document.createElement('div');
-                actions.className = 'dhh-track-actions';
-                const favorite = document.createElement('button');
-                favorite.type = 'button';
-                favorite.className = 'dhh-favorite-btn';
-                favorite.textContent = '♡';
-                favorite.addEventListener('click', event => {
-                    event.stopPropagation();
-                    const key = trackKey(item);
-                    if (favoriteSet.has(key)) favoriteSet.delete(key); else favoriteSet.add(key);
-                    refreshFavoriteButtons();
-                    applyDhhFilters();
-                });
-                const open = document.createElement('a');
-                open.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(title + ' ' + artist);
-                open.target = '_blank';
-                open.rel = 'noopener noreferrer';
-                open.textContent = '↗';
-                open.setAttribute('aria-label', 'Search this track on YouTube');
-                actions.append(favorite, open);
-                item.appendChild(actions);
-                item.tabIndex = 0;
-                item.setAttribute('role', 'button');
-                item.setAttribute('aria-label', 'Select ' + title + ' by ' + artist);
-                item.addEventListener('click', event => {
-                    if (event.target.closest('a,button')) return;
-                    selectTrack(item);
-                });
-                item.addEventListener('keydown', event => {
-                    if ((event.key === 'Enter' || event.key === ' ') && !event.target.closest('a,button')) {
-                        event.preventDefault(); selectTrack(item);
-                    }
-                });
-            });
-
-            if (trackTotal) trackTotal.textContent = dhhTrackItems.length;
-            refreshFavoriteButtons();
-
-            if (favoriteToggle) {
-                favoriteToggle.addEventListener('click', function () {
-                    favoritesOnly = !favoritesOnly;
-                    favoriteToggle.classList.toggle('active', favoritesOnly);
-                    favoriteToggle.setAttribute('aria-pressed', String(favoritesOnly));
-                    favoriteToggle.textContent = favoritesOnly ? '♥ Showing favourites' : '♡ Favourites only';
-                    applyDhhFilters();
-                });
-            }
-
-            if (sortSelect) {
-                sortSelect.addEventListener('change', function () {
-                    document.querySelectorAll('#dhh-vibes-page .dhh-section').forEach(section => {
-                        const list = section.querySelector('.track-list');
-                        if (!list) return;
-                        const items = Array.from(list.querySelectorAll('.track-item'));
-                        items.sort((a, b) => {
-                            if (sortSelect.value === 'az') return trackKey(a).localeCompare(trackKey(b));
-                            if (sortSelect.value === 'za') return trackKey(b).localeCompare(trackKey(a));
-                            return originalPositions.get(a) - originalPositions.get(b);
-                        });
-                        items.forEach(item => list.appendChild(item));
-                    });
-                });
-            }
-
-            if (shuffleBtn) {
-                shuffleBtn.addEventListener('click', function () {
-                    const candidates = dhhTrackItems.filter(item => {
-                        const visible = item.style.display !== 'none' && item.closest('.dhh-section')?.style.display !== 'none';
-                        return visible && (!favoritesOnly || favoriteSet.has(trackKey(item)));
-                    });
-                    if (!candidates.length) {
-                        if (resultsMeta) resultsMeta.textContent = 'No tracks available for this shuffle. Adjust your filters.';
-                        return;
-                    }
-                    selectTrack(candidates[Math.floor(Math.random() * candidates.length)]);
-                });
-            }
-
-            // Extend the existing live filters without changing the original artist/era groups.
-            const originalApplyDhhFilters = applyDhhFilters;
-            applyDhhFilters = function () {
-                originalApplyDhhFilters();
-                if (favoritesOnly) {
-                    let visible = 0;
-                    dhhSections.forEach(section => {
-                        let sectionVisible = 0;
-                        section.querySelectorAll('.track-item').forEach(item => {
-                            if (item.style.display !== 'none' && !favoriteSet.has(trackKey(item))) item.style.display = 'none';
-                            if (item.style.display !== 'none') { sectionVisible++; visible++; }
-                        });
-                        section.style.display = sectionVisible ? 'block' : 'none';
-                    });
-                    if (emptyState) emptyState.style.display = visible === 0 ? 'block' : 'none';
-                    if (resultsMeta) resultsMeta.textContent = 'Showing ' + visible + ' favourite tracks';
-                }
-            };
 
             function updateProgress() {
                 const docHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -1572,10 +1853,342 @@
             }
 
             window.addEventListener('scroll', updateProgress, { passive: true });
-            window.addEventListener('hashchange', updateProgress);
             updateProgress();
         })();
     </script>
 
+<script>
+/* dhh-upgrade.js — DHH Rotation upgrade for SHIVANSH PRIME site.
+   Add ONE line before </body> (after your main <script>):
+   <script src="dhh-upgrade.js"><\/script>
+   Keep this file in the same folder as your HTML. */
+(function () {
+    var style = document.createElement('style');
+    style.textContent = "\n    .dhh-mood-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; }\n    .dhh-mood-tag {\n        font-style: normal; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.04em;\n        padding: 2px 8px; border-radius: 999px; border: 1px solid; white-space: nowrap;\n    }\n    .dhh-mood-tag[data-mood=\"lyrical\"]  { color: #c6a7ff; border-color: rgba(198,167,255,.45); background: rgba(198,167,255,.1); }\n    .dhh-mood-tag[data-mood=\"hype\"]     { color: #ff9d6b; border-color: rgba(255,157,107,.45); background: rgba(255,120,60,.1); }\n    .dhh-mood-tag[data-mood=\"album\"]    { color: #f7ca18; border-color: rgba(247,202,24,.45);  background: rgba(247,202,24,.08); }\n    .dhh-mood-tag[data-mood=\"collab\"]   { color: #7fe3b4; border-color: rgba(127,227,180,.4);  background: rgba(72,213,151,.08); }\n    .dhh-mood-tag[data-mood=\"vibe\"]     { color: #9fb3d9; border-color: rgba(159,179,217,.35); background: rgba(159,179,217,.07); }\n\n    .track-item.has-note .dhh-track-main strong::after { content: \" \ud83d\udcdd\"; font-size: 0.72em; }\n\n    .dhh-artist-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin: 0 0 22px; }\n    .dhh-artist-card {\n        text-align: left; font: inherit; color: inherit; cursor: pointer;\n        padding: 16px 18px; border-radius: 15px;\n        background: linear-gradient(135deg, rgba(255,255,255,.05), rgba(255,255,255,.015));\n        border: 1px solid rgba(255,255,255,.1); transition: border-color .2s, transform .2s;\n    }\n    .dhh-artist-card:hover { border-color: rgba(241,196,15,.55); transform: translateY(-2px); }\n    .dhh-artist-card h3 { margin: 0 0 10px; color: #fff; font-size: 1.05rem; }\n    .dhh-artist-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }\n    .dhh-artist-facts b { display: block; color: #f7ca18; font-size: 1.2rem; line-height: 1.2; }\n    .dhh-artist-facts small { color: #a7a5b8; font-size: 0.68rem; }\n\n    .dhh-mood-chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }\n    .dhh-mood-chips > span { color: #a7a5b8; font-size: 0.78rem; font-weight: 700; margin-right: 2px; }\n\n    .dhh-clean-stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin: 0 0 18px; }\n    .dhh-clean-stats div { padding: 11px 14px; border-radius: 13px; background: #15151f; border: 1px solid rgba(255,255,255,.08); min-width: 0; }\n    .dhh-clean-stats b { display: block; color: #fff; font-size: 1.05rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }\n    .dhh-clean-stats small { color: #a7a5b8; font-size: 0.7rem; letter-spacing: .06em; }\n    .dhh-clean-stats button { margin-top: 6px; }\n\n    .dhh-note-box { margin: -6px 0 20px; padding: 14px 16px; border-radius: 15px; background: #13131c; border: 1px solid rgba(190,150,255,.18); }\n    .dhh-note-box label { display: flex; justify-content: space-between; gap: 10px; color: #c6a7ff; font-size: 0.8rem; font-weight: 800; margin-bottom: 8px; }\n    .dhh-note-box label em { font-style: normal; color: #8cf0c0; font-weight: 700; opacity: 0; transition: opacity .25s; }\n    .dhh-note-box label em.show { opacity: 1; }\n    .dhh-note-box textarea {\n        width: 100%; min-height: 64px; resize: vertical; background: #0d0d14; color: #fff;\n        border: 1px solid rgba(255,255,255,.14); border-radius: 11px; padding: 10px 12px; font: inherit; font-size: 0.9rem;\n    }\n    .dhh-note-box textarea:focus { border-color: #f1c40f; outline: none; }\n\n    #dhhToast {\n        position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none;\n        background: #f1c40f; color: #17120a; font-weight: 800; font-size: 0.86rem;\n        padding: 10px 18px; border-radius: 999px; z-index: 4000; transition: opacity .2s, transform .2s;\n    }\n    #dhhToast.show { opacity: 1; transform: translate(-50%, 0); }\n\n    @media (max-width: 650px) {\n        .dhh-clean-stats { grid-template-columns: 1fr 1fr; }\n        .dhh-artist-facts small { font-size: 0.62rem; }\n    }\n";
+    document.head.appendChild(style);
+    var toast = document.createElement('div');
+    toast.id = 'dhhToast'; toast.setAttribute('role', 'status'); toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+})();
+(function () {
+    const page = document.getElementById('dhh-vibes-page');
+    if (!page) return;
+
+    /* ---------- 1. Mood setup (edit these lists to change tags) ---------- */
+    const MOODS = {
+        lyrical: { label: '🎯 Lyrical' },
+        hype:    { label: '🔥 Hype' },
+        album:   { label: '💿 Album Cut' },
+        collab:  { label: '🤝 Collab' },
+        vibe:    { label: '🎧 Vibe' }
+    };
+    const LYRICAL = ['no cap','seedha makeover','vyanjan','maharani','saza-e-maut','kaha tak','fall off','living legend',
+        'villain','dream','still standing','i guess','prarthana','freeverse feast (langar)','samajh mein aaya kya?',
+        'king of indian hip hop','kya bolti public','what\'s my name','role model','kaisa mera desh'];
+    const HYPE = ['machayenge','firse machayenge','machayenge 3','machayenge 4','makasam','roll up','gang gang','trap aiba',
+        'sumwali daav','bolra hai sadak','king of the streets','hola amigo','khatta flow','untouchable','lil bunty',
+        'mat kar lala','hawa','company','giraftaar','quarantine'];
+    const ARTIST_NAME = { krsna: 'KR$NA', emiway: 'Emiway Bantai' };
+
+    /* ---------- storage helpers ---------- */
+    const K_FAV = 'shivansh_dhh_favs', K_LAST = 'shivansh_dhh_last', K_NOTES = 'shivansh_dhh_notes';
+    function load(key, fallback) {
+        try { const v = JSON.parse(localStorage.getItem(key)); return v == null ? fallback : v; } catch (e) { return fallback; }
+    }
+    function save(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+
+    const items = Array.from(page.querySelectorAll('.track-item'));
+    if (!items.length) return;
+    const validKeys = new Set(items.map(function (i) { return i.dataset.key; }));
+    let notes = load(K_NOTES, {});
+    if (typeof notes !== 'object' || Array.isArray(notes)) notes = {};
+
+    /* ---------- 2. Tag every track ---------- */
+    items.forEach(function (item) {
+        const section = item.closest('.dhh-section');
+        const title = (item.dataset.title || '').toLowerCase();
+        const sub = item.dataset.sub || '';
+        const moods = [];
+        if (LYRICAL.indexOf(title) !== -1) moods.push('lyrical');
+        if (HYPE.indexOf(title) !== -1) moods.push('hype');
+        if (section && section.dataset.era === 'albums') moods.push('album');
+        if (sub.indexOf('×') !== -1) moods.push('collab');
+        if (!moods.length) moods.push('vibe');
+        item.dataset.moods = moods.join(' ');
+        item.dataset.artist = section ? section.dataset.artist : '';
+
+        const row = document.createElement('div');
+        row.className = 'dhh-mood-row';
+        moods.forEach(function (m) {
+            const tag = document.createElement('em');
+            tag.className = 'dhh-mood-tag';
+            tag.dataset.mood = m;
+            tag.textContent = MOODS[m].label;
+            row.appendChild(tag);
+        });
+        const main = item.querySelector('.dhh-track-main');
+        if (main) main.appendChild(row);
+    });
+
+    /* ---------- helpers: names, clipboard, toast ---------- */
+    function trackName(item) {
+        const sub = item.dataset.sub || '';
+        const who = sub.indexOf('×') !== -1 ? sub : (ARTIST_NAME[item.dataset.artist] || sub);
+        return item.dataset.title + ' — ' + who;
+    }
+    const toastEl = document.getElementById('dhhToast');
+    let toastTimer;
+    function toast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 1800);
+    }
+    function copyText(text, okMsg) {
+        function fallback() {
+            const t = document.createElement('textarea');
+            t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0';
+            document.body.appendChild(t); t.select();
+            let ok = false;
+            try { ok = document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(t);
+            toast(ok ? okMsg : 'Copy blocked — select the text manually');
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () { toast(okMsg); }, fallback);
+        } else { fallback(); }
+    }
+
+    /* ---------- 3. Copy button on each track ---------- */
+    items.forEach(function (item) {
+        const actions = item.querySelector('.dhh-track-actions');
+        if (!actions) return;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = '⧉';
+        btn.title = 'Copy track name';
+        btn.setAttribute('aria-label', 'Copy name of ' + item.dataset.title);
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            copyText(trackName(item), 'Copied: ' + item.dataset.title);
+        });
+        actions.insertBefore(btn, actions.firstChild);
+    });
+
+    /* ---------- 4. Now-playing: Copy Name + Share Playlist ---------- */
+    const actionsBar = page.querySelector('.dhh-player-actions');
+    const ytLink = document.getElementById('dhhNowYtLink');
+    function selectedItem() { return page.querySelector('.track-item.dhh-selected'); }
+
+    const copyNowBtn = document.createElement('button');
+    copyNowBtn.type = 'button'; copyNowBtn.className = 'dhh-action-btn'; copyNowBtn.textContent = 'Copy Name';
+    copyNowBtn.addEventListener('click', function () {
+        const sel = selectedItem();
+        if (sel) copyText(trackName(sel), 'Copied: ' + sel.dataset.title);
+    });
+
+    const shareBtn = document.createElement('button');
+    shareBtn.type = 'button'; shareBtn.className = 'dhh-action-btn'; shareBtn.textContent = 'Share Playlist';
+    shareBtn.addEventListener('click', function () {
+        const favs = load(K_FAV, []);
+        let pool = items.filter(function (i) { return favs.indexOf(i.dataset.key) !== -1; });
+        let heading = '🎤 SHIVANSH PRIME — My DHH Favorites';
+        if (!pool.length) {
+            pool = items.filter(function (i) { return i.style.display !== 'none'; }).slice(0, 10);
+            heading = '🎤 SHIVANSH PRIME — DHH Rotation';
+        }
+        const seen = {}, lines = [];
+        pool.forEach(function (i) {
+            const k = i.dataset.title.toLowerCase();
+            if (!seen[k]) { seen[k] = 1; lines.push(lines.length + 1 + '. ' + trackName(i)); }
+        });
+        const url = location.href.split('#')[0] + '#dhh-vibes-page';
+        const text = heading + '\n' + lines.join('\n') + '\n\n' + url;
+        if (navigator.share) {
+            navigator.share({ title: heading, text: text }).catch(function () {});
+        } else {
+            copyText(text, 'Playlist copied (' + lines.length + ' tracks)');
+        }
+    });
+    if (actionsBar) {
+        actionsBar.insertBefore(copyNowBtn, ytLink);
+        actionsBar.insertBefore(shareBtn, ytLink);
+    }
+
+    /* ---------- 5. Artist quick-stats cards ---------- */
+    const strip = page.querySelector('.dhh-stat-strip');
+    const artistGrid = document.createElement('div');
+    artistGrid.className = 'dhh-artist-grid';
+    if (strip) strip.insertAdjacentElement('afterend', artistGrid);
+
+    function renderArtistStats() {
+        const favs = new Set(load(K_FAV, []));
+        artistGrid.innerHTML = '';
+        Object.keys(ARTIST_NAME).forEach(function (a) {
+            const mine = items.filter(function (i) { return i.dataset.artist === a; });
+            const count = function (m) { return mine.filter(function (i) { return i.dataset.moods.split(' ').indexOf(m) !== -1; }).length; };
+            const favCount = mine.filter(function (i) { return favs.has(i.dataset.key); }).length;
+            const uniq = new Set(mine.map(function (i) { return i.dataset.title.toLowerCase(); })).size;
+            const card = document.createElement('button');
+            card.type = 'button'; card.className = 'dhh-artist-card';
+            card.setAttribute('aria-label', 'Filter by ' + ARTIST_NAME[a]);
+            card.innerHTML = '<h3>' + ARTIST_NAME[a] + '</h3><div class="dhh-artist-facts">' +
+                '<div><b>' + uniq + '</b><small>Unique</small></div>' +
+                '<div><b>' + count('album') + '</b><small>Album cuts</small></div>' +
+                '<div><b>' + count('hype') + '</b><small>Hype</small></div>' +
+                '<div><b>' + favCount + '</b><small>Favorites</small></div></div>';
+            card.addEventListener('click', function () {
+                const b = page.querySelector('.dhh-filter-btn[data-filter="' + a + '"]');
+                if (b) b.click();
+            });
+            artistGrid.appendChild(card);
+        });
+    }
+
+    /* ---------- 6. Clean counters + reset ---------- */
+    const clean = document.createElement('div');
+    clean.className = 'dhh-clean-stats';
+    clean.innerHTML =
+        '<div><b id="dhhCleanFavs">0</b><small>UNIQUE FAVORITES</small></div>' +
+        '<div><b id="dhhCleanNotes">0</b><small>NOTES SAVED</small></div>' +
+        '<div><b id="dhhCleanLast">—</b><small>LAST PLAYED</small>' +
+        '<button type="button" id="dhhClearSaved" class="dhh-reset-btn">Clear notes &amp; last track</button></div>';
+    artistGrid.insertAdjacentElement('afterend', clean);
+    const cleanFavs = document.getElementById('dhhCleanFavs');
+    const cleanNotes = document.getElementById('dhhCleanNotes');
+    const cleanLast = document.getElementById('dhhCleanLast');
+
+    function updateCleanStats() {
+        const favs = load(K_FAV, []).filter(function (k) { return validKeys.has(k); });
+        const uniq = new Set(favs.map(function (k) { return k.split('||')[0].toLowerCase(); }));
+        cleanFavs.textContent = String(uniq.size);
+        cleanNotes.textContent = String(Object.keys(notes).length);
+        const lastKey = load(K_LAST, null);
+        const lastItem = items.filter(function (i) { return i.dataset.key === lastKey; })[0];
+        cleanLast.textContent = lastItem ? lastItem.dataset.title : '—';
+        items.forEach(function (i) { i.classList.toggle('has-note', !!notes[i.dataset.key]); });
+        renderArtistStats();
+    }
+
+    document.getElementById('dhhClearSaved').addEventListener('click', function () {
+        if (!confirm('Clear all saved notes and the last played track? Favorites stay.')) return;
+        notes = {};
+        save(K_NOTES, notes);
+        try { localStorage.removeItem(K_LAST); } catch (e) {}
+        noteArea.value = '';
+        updateCleanStats();
+        toast('Notes & last track cleared');
+    });
+
+    /* ---------- 7. Note editor for the selected track ---------- */
+    const nowCard = page.querySelector('.dhh-now-playing');
+    const noteBox = document.createElement('div');
+    noteBox.className = 'dhh-note-box';
+    noteBox.innerHTML = '<label for="dhhNoteArea"><span id="dhhNoteLabel">Note for selected track</span><em id="dhhNoteSaved">Saved ✓</em></label>' +
+        '<textarea id="dhhNoteArea" maxlength="300" placeholder="Why this track? Best verse, coding mood, who to share it with..."></textarea>';
+    if (nowCard) nowCard.insertAdjacentElement('afterend', noteBox);
+    const noteArea = document.getElementById('dhhNoteArea');
+    const noteLabel = document.getElementById('dhhNoteLabel');
+    const noteSaved = document.getElementById('dhhNoteSaved');
+    let currentKey = null, noteTimer;
+
+    noteArea.addEventListener('input', function () {
+        if (!currentKey) return;
+        clearTimeout(noteTimer);
+        noteTimer = setTimeout(function () {
+            const v = noteArea.value.trim();
+            if (v) notes[currentKey] = v; else delete notes[currentKey];
+            save(K_NOTES, notes);
+            updateCleanStats();
+            noteSaved.classList.add('show');
+            setTimeout(function () { noteSaved.classList.remove('show'); }, 1200);
+        }, 350);
+    });
+
+    /* ---------- 8. Remember last selected track ---------- */
+    function onSelectionChange() {
+        const sel = selectedItem();
+        if (!sel) return;
+        currentKey = sel.dataset.key;
+        save(K_LAST, currentKey);
+        noteLabel.textContent = 'Note for: ' + sel.dataset.title;
+        noteArea.value = notes[currentKey] || '';
+        updateCleanStats();
+    }
+
+    const lastKey = load(K_LAST, null);
+    const lastItem = items.filter(function (i) { return i.dataset.key === lastKey; })[0];
+    if (lastItem) {
+        const main = lastItem.querySelector('.dhh-track-main');
+        if (main) main.click();   /* uses your own selectTrack() */
+    }
+    onSelectionChange();
+    if (nowCard) {
+        new MutationObserver(onSelectionChange).observe(nowCard, { childList: true, subtree: true, characterData: true });
+    }
+
+    /* ---------- 9. Mood filter (works together with your filters) ---------- */
+    const controls = page.querySelector('.dhh-controls');
+    const filterRow = page.querySelector('.dhh-filter-row');
+    const sortSelect = document.getElementById('dhhSortSelect');
+    const resultsMeta = document.getElementById('dhhResultsMeta');
+    const emptyState = document.getElementById('dhhEmptyState');
+    let activeMood = 'all';
+
+    const chipRow = document.createElement('div');
+    chipRow.className = 'dhh-mood-chips';
+    chipRow.setAttribute('role', 'group');
+    chipRow.setAttribute('aria-label', 'Filter by mood');
+    chipRow.innerHTML = '<span>Mood:</span><button type="button" class="dhh-filter-btn active" data-mood="all">All</button>' +
+        Object.keys(MOODS).map(function (m) {
+            return '<button type="button" class="dhh-filter-btn" data-mood="' + m + '">' + MOODS[m].label + '</button>';
+        }).join('');
+    if (filterRow) filterRow.insertAdjacentElement('afterend', chipRow);
+
+    function applyMood() {
+        if (activeMood !== 'all') {
+            items.forEach(function (i) {
+                if (i.style.display !== 'none' && i.dataset.moods.split(' ').indexOf(activeMood) === -1) i.style.display = 'none';
+            });
+        }
+        let visible = 0;
+        page.querySelectorAll('.dhh-section').forEach(function (sec) {
+            const n = Array.prototype.filter.call(sec.querySelectorAll('.track-item'), function (i) { return i.style.display !== 'none'; }).length;
+            sec.style.display = n ? 'block' : 'none';
+            visible += n;
+        });
+        if (resultsMeta) {
+            resultsMeta.textContent = 'Showing ' + visible + ' of ' + items.length + ' tracks' +
+                (activeMood !== 'all' ? ' • ' + MOODS[activeMood].label : '');
+        }
+        if (emptyState) emptyState.style.display = visible === 0 ? 'block' : 'none';
+    }
+
+    chipRow.addEventListener('click', function (e) {
+        const b = e.target.closest('[data-mood]');
+        if (!b) return;
+        activeMood = b.dataset.mood;
+        chipRow.querySelectorAll('[data-mood]').forEach(function (x) { x.classList.toggle('active', x === b); });
+        if (sortSelect) sortSelect.dispatchEvent(new Event('change'));  /* re-runs your filters first, then ours */
+    });
+
+    /* run our mood pass right after any of your own controls fire */
+    ['input', 'change', 'click'].forEach(function (evt) {
+        controls.addEventListener(evt, function () { setTimeout(applyMood, 0); });
+    });
+    page.querySelectorAll('.dhh-fav-btn').forEach(function (b) {
+        b.addEventListener('click', function () { setTimeout(function () { updateCleanStats(); applyMood(); }, 0); });
+    });
+    const resetBtn = document.getElementById('dhhResetBtn');
+    if (resetBtn) resetBtn.addEventListener('click', function () {
+        activeMood = 'all';
+        chipRow.querySelectorAll('[data-mood]').forEach(function (x) { x.classList.toggle('active', x.dataset.mood === 'all'); });
+        setTimeout(applyMood, 0);
+    });
+
+    updateCleanStats();
+})();
+
+</script>
 </body>
 </html>
